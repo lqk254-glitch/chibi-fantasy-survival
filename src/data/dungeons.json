@@ -1,0 +1,65 @@
+[
+  {
+    "id": "dungeon_fire_cavern",
+    "name": "Động Hỏa Diệm",
+    "element": "fire",
+    "recommendedCounter": "ice",
+    "icon": "🔥",
+    "unlockCondition": {
+      "type": "clear_stage",
+      "stageId": "chapter_1_meadow",
+      "label": "Vượt Chương 1 – Thảo Nguyên Ánh Sao"
+    },
+    "roundCount": 4,
+    "enemyPool": ["imp_flame", "puglin_ember", "golem_ruin"],
+    "bossId": "boss_slime_king",
+    "rewards": {
+      "metaGold": 260,
+      "forgeStones": 18,
+      "skillShards": 25,
+      "elementalCore": { "element": "fire", "amount": 5 }
+    }
+  },
+  {
+    "id": "dungeon_frost_sanctum",
+    "name": "Lãnh Địa Băng Tinh",
+    "element": "ice",
+    "recommendedCounter": "lightning",
+    "icon": "❄️",
+    "unlockCondition": {
+      "type": "clear_stage",
+      "stageId": "chapter_2_forest",
+      "label": "Vượt Chương 2 – Rừng Phép Thuật"
+    },
+    "roundCount": 4,
+    "enemyPool": ["imp_frost", "frog_crystal", "shroom_magic"],
+    "bossId": "boss_moon_wolf",
+    "rewards": {
+      "metaGold": 340,
+      "forgeStones": 24,
+      "skillShards": 35,
+      "elementalCore": { "element": "ice", "amount": 6 }
+    }
+  },
+  {
+    "id": "dungeon_thunder_spire",
+    "name": "Tháp Lôi Đình",
+    "element": "lightning",
+    "recommendedCounter": "wind",
+    "icon": "⚡",
+    "unlockCondition": {
+      "type": "clear_stage",
+      "stageId": "chapter_3_ruins",
+      "label": "Vượt Chương 3 – Tàn Tích Cổ Đại"
+    },
+    "roundCount": 5,
+    "enemyPool": ["puglin_raider", "spider_crypt", "wasp_meadow"],
+    "bossId": "boss_ancient_guardian",
+    "rewards": {
+      "metaGold": 480,
+      "forgeStones": 34,
+      "skillShards": 50,
+      "elementalCore": { "element": "lightning", "amount": 8 }
+    }
+  }
+]

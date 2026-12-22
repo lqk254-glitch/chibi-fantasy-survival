@@ -1,0 +1,133 @@
+{
+  "multipliers": {
+    "strong": 1.25,
+    "neutral": 1.0,
+    "weak": 0.8
+  },
+  "cycleRule": "Hỏa > Phong > Lôi > Băng > Hỏa; Quang ↔ Ám (cả hai gây 1.25x lên nhau)",
+  "resonances": [
+    {
+      "id": "same_element_2",
+      "requiredCount": 2,
+      "label": "Cộng Hưởng 2 Cùng Hệ",
+      "description": "Toàn đội +10% Sát Thương Nguyên Tố.",
+      "attackBonusPct": 0.1
+    },
+    {
+      "id": "same_element_3",
+      "requiredCount": 3,
+      "label": "Cộng Hưởng 3 Cùng Hệ",
+      "description": "Toàn đội +22% Sát Thương Nguyên Tố & +8% Chí Mạng.",
+      "attackBonusPct": 0.22,
+      "critRateBonus": 0.08
+    },
+    {
+      "id": "trinity_diverse",
+      "requiredCount": 3,
+      "label": "Đa Nguyên Tố (3 Hệ Khác Nhau)",
+      "description": "Toàn đội +12% HP tối đa & +10% Thu nhập Vàng mỗi Round.",
+      "hpBonusPct": 0.12,
+      "roundGoldBonusPct": 0.1
+    }
+  ],
+  "elements": {
+    "fire": {
+      "id": "fire",
+      "name": "Hỏa",
+      "icon": "🔥",
+      "strongAgainst": ["wind"],
+      "weakAgainst": ["ice"],
+      "palette": {
+        "primary": "#FF9E8A",
+        "secondary": "#FFD0A8",
+        "accent": "#FF6B6B",
+        "glow": "#FFB347",
+        "outline": "#5C2E2E"
+      }
+    },
+    "wind": {
+      "id": "wind",
+      "name": "Phong",
+      "icon": "🍃",
+      "strongAgainst": ["lightning"],
+      "weakAgainst": ["fire"],
+      "palette": {
+        "primary": "#9DE8B8",
+        "secondary": "#D8FBE4",
+        "accent": "#52C79A",
+        "glow": "#B8F7D4",
+        "outline": "#2A5442"
+      }
+    },
+    "lightning": {
+      "id": "lightning",
+      "name": "Lôi",
+      "icon": "⚡",
+      "strongAgainst": ["ice"],
+      "weakAgainst": ["wind"],
+      "palette": {
+        "primary": "#FFE680",
+        "secondary": "#FFF5C2",
+        "accent": "#C792EA",
+        "glow": "#FFF07C",
+        "outline": "#4B3B6B"
+      }
+    },
+    "ice": {
+      "id": "ice",
+      "name": "Băng",
+      "icon": "❄️",
+      "strongAgainst": ["fire"],
+      "weakAgainst": ["lightning"],
+      "palette": {
+        "primary": "#9CE3F8",
+        "secondary": "#DDF6FF",
+        "accent": "#5BC0EB",
+        "glow": "#AEEFFF",
+        "outline": "#2B4A62"
+      }
+    },
+    "light": {
+      "id": "light",
+      "name": "Quang",
+      "icon": "✨",
+      "strongAgainst": ["dark"],
+      "weakAgainst": [],
+      "palette": {
+        "primary": "#FFD6E7",
+        "secondary": "#FFF4C7",
+        "accent": "#F8A5C2",
+        "glow": "#FFE999",
+        "outline": "#593E52"
+      }
+    },
+    "dark": {
+      "id": "dark",
+      "name": "Ám",
+      "icon": "🌙",
+      "strongAgainst": ["light"],
+      "weakAgainst": [],
+      "palette": {
+        "primary": "#C3A6F0",
+        "secondary": "#E5D9FA",
+        "accent": "#9A6FE0",
+        "glow": "#D4B8FF",
+        "outline": "#382552"
+      }
+    },
+    "physical": {
+      "id": "physical",
+      "name": "Vật Lý",
+      "icon": "⚔️",
+      "strongAgainst": [],
+      "weakAgainst": [],
+      "palette": {
+        "primary": "#E2D9CE",
+        "secondary": "#F8F4EE",
+        "accent": "#BFA893",
+        "glow": "#FFF0D6",
+        "outline": "#4D4039"
+      }
+    }
+  }
+}

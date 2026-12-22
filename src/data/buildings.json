@@ -1,0 +1,62 @@
+[
+  {
+    "id": "main_hall",
+    "name": "Nhà Chính",
+    "icon": "🏰",
+    "description": "Trại trung tâm. Nâng cấp (4 đồng) tăng thu nhập cuối round và buff Công/HP cho Anh Hùng.",
+    "accentColor": "#FFD166",
+    "placeable": false,
+    "maxLevel": 4,
+    "levels": [
+      { "cost": 0, "hp": 320, "incomePerRound": 1, "heroAtkBonus": 0, "heroHpBonus": 0 },
+      { "cost": 4, "hp": 460, "incomePerRound": 2, "heroAtkBonus": 0.1, "heroHpBonus": 0.1 },
+      { "cost": 7, "hp": 640, "incomePerRound": 4, "heroAtkBonus": 0.22, "heroHpBonus": 0.2 },
+      { "cost": 11, "hp": 900, "incomePerRound": 6, "heroAtkBonus": 0.36, "heroHpBonus": 0.32 }
+    ]
+  },
+  {
+    "id": "gold_mine",
+    "name": "Mỏ Vàng",
+    "icon": "⛏️",
+    "description": "Đào thêm đồng Vàng Trận sau mỗi Round để mở rộng căn cứ nhanh hơn.",
+    "accentColor": "#FFE066",
+    "placeable": true,
+    "maxLevel": 4,
+    "levels": [
+      { "cost": 4, "hp": 140, "incomePerRound": 2 },
+      { "cost": 6, "hp": 210, "incomePerRound": 4 },
+      { "cost": 9, "hp": 300, "incomePerRound": 6 },
+      { "cost": 13, "hp": 420, "incomePerRound": 9 }
+    ]
+  },
+  {
+    "id": "magic_tower",
+    "name": "Tháp Canh",
+    "icon": "🗼",
+    "description": "Tự động bắn cầu phép tầm xa tiêu diệt quái tiến gần căn cứ (giá rẻ chỉ 1 đồng!).",
+    "accentColor": "#9CE3F8",
+    "placeable": true,
+    "maxLevel": 4,
+    "levels": [
+      { "cost": 1, "hp": 160, "damage": 22, "attackRange": 11.5, "attackCooldown": 1.05 },
+      { "cost": 3, "hp": 230, "damage": 35, "attackRange": 12.8, "attackCooldown": 0.9 },
+      { "cost": 5, "hp": 320, "damage": 54, "attackRange": 14.0, "attackCooldown": 0.76 },
+      { "cost": 8, "hp": 440, "damage": 80, "attackRange": 15.2, "attackCooldown": 0.62 }
+    ]
+  },
+  {
+    "id": "chibi_barracks",
+    "name": "Trại Lính Chibi",
+    "icon": "⛺",
+    "description": "Triệu hồi các chiến binh Chibi nhỏ tự động tuần tra và đánh quái quanh căn cứ.",
+    "accentColor": "#FFB3D9",
+    "placeable": true,
+    "maxLevel": 4,
+    "levels": [
+      { "cost": 2, "hp": 180, "unitCount": 1, "unitAttack": 14, "unitHp": 90 },
+      { "cost": 4, "hp": 260, "unitCount": 2, "unitAttack": 20, "unitHp": 130 },
+      { "cost": 7, "hp": 360, "unitCount": 2, "unitAttack": 30, "unitHp": 185 },
+      { "cost": 10, "hp": 490, "unitCount": 3, "unitAttack": 42, "unitHp": 250 }
+    ]
+  }
+]

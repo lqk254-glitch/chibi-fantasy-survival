@@ -1,0 +1,14 @@
+[
+  { "id": "eq_sword_star", "name": "Kiếm Ánh Sao", "slot": "weapon", "icon": "⚔️", "mainStatKey": "attack", "baseMainValue": 12 },
+  { "id": "eq_staff_frost", "name": "Trượng Tuyết Mai", "slot": "weapon", "icon": "🪄", "mainStatKey": "attack", "baseMainValue": 14 },
+  { "id": "eq_hat_ribbon", "name": "Mũ Ruy Băng", "slot": "helmet", "icon": "🎀", "mainStatKey": "maxHp", "baseMainValue": 38 },
+  { "id": "eq_hat_tiara", "name": "Vương Miện Pha Lê", "slot": "helmet", "icon": "👑", "mainStatKey": "maxHp", "baseMainValue": 44 },
+  { "id": "eq_armor_dress", "name": "Váy Giáp Thảo Nguyên", "slot": "armor", "icon": "👗", "mainStatKey": "maxHp", "baseMainValue": 52 },
+  { "id": "eq_armor_cloak", "name": "Áo Choàng Tinh Tú", "slot": "armor", "icon": "🧥", "mainStatKey": "armor", "baseMainValue": 4 },
+  { "id": "eq_gloves_silk", "name": "Găng Lụa Gió", "slot": "gloves", "icon": "🧤", "mainStatKey": "attackSpeed", "baseMainValue": 0.08 },
+  { "id": "eq_gloves_claw", "name": "Găng Bạo Kích", "slot": "gloves", "icon": "🥊", "mainStatKey": "critRate", "baseMainValue": 0.06 },
+  { "id": "eq_boots_meadow", "name": "Giày Cỏ Mềm", "slot": "boots", "icon": "👢", "mainStatKey": "moveSpeed", "baseMainValue": 0.07 },
+  { "id": "eq_boots_wing", "name": "Ủng Cánh Tiên", "slot": "boots", "icon": "🪽", "mainStatKey": "moveSpeed", "baseMainValue": 0.09 },
+  { "id": "eq_acc_clover", "name": "Bùa Cỏ Bốn Lá", "slot": "accessory", "icon": "🍀", "mainStatKey": "goldBonus", "baseMainValue": 0.1 },
+  { "id": "eq_acc_gem", "name": "Dây Chuyền Trăng", "slot": "accessory", "icon": "📿", "mainStatKey": "expBonus", "baseMainValue": 0.1 }
+]

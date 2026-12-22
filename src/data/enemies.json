@@ -1,0 +1,388 @@
+[
+  {
+    "id": "goblin_club",
+    "name": "Goblin Chùy Gỗ",
+    "archetype": "goblin",
+    "element": "wind",
+    "isBoss": false,
+    "modelPath": null,
+    "spritePath": "/assets/art/goblin_enemy.png",
+    "scale": 1.02,
+    "radius": 0.58,
+    "stats": {
+      "maxHp": 64,
+      "attack": 11,
+      "moveSpeed": 3.05,
+      "expDrop": 22,
+      "battleGoldDrop": 0
+    },
+    "appearance": {
+      "bodyColor": "#82D16B",
+      "bellyColor": "#C4F2A8",
+      "accentColor": "#A66A38",
+      "eyeColor": "#FFD166",
+      "outlineColor": "#2D4F24"
+    }
+  },
+  {
+    "id": "slime_meadow",
+    "name": "Slime Thảo Nguyên",
+    "archetype": "slime",
+    "element": "wind",
+    "isBoss": false,
+    "modelPath": "/assets/models/enemies/slime_enemy.glb",
+    "scale": 1.0,
+    "radius": 0.55,
+    "stats": {
+      "maxHp": 40,
+      "attack": 7,
+      "moveSpeed": 2.35,
+      "expDrop": 16,
+      "battleGoldDrop": 0
+    },
+    "appearance": {
+      "bodyColor": "#9BF0C7",
+      "bellyColor": "#DDFCEB",
+      "accentColor": "#5DD39E",
+      "eyeColor": "#2A3D34",
+      "outlineColor": "#2A5442"
+    }
+  },
+  {
+    "id": "wolf_forest",
+    "name": "Sói Rừng Chibi",
+    "archetype": "wolf",
+    "element": "dark",
+    "isBoss": false,
+    "modelPath": "/assets/models/enemies/wolf.glb",
+    "scale": 1.05,
+    "radius": 0.62,
+    "stats": {
+      "maxHp": 68,
+      "attack": 11,
+      "moveSpeed": 3.45,
+      "expDrop": 24,
+      "battleGoldDrop": 0
+    },
+    "appearance": {
+      "bodyColor": "#BFA8E8",
+      "bellyColor": "#F0E9FF",
+      "accentColor": "#8C6CC7",
+      "eyeColor": "#FF8FA3",
+      "outlineColor": "#3E2C5E"
+    }
+  },
+  {
+    "id": "shroom_magic",
+    "name": "Nấm Phép Pastel",
+    "archetype": "mushroom",
+    "element": "ice",
+    "isBoss": false,
+    "modelPath": "/assets/models/enemies/mushnub.glb",
+    "scale": 1.05,
+    "radius": 0.6,
+    "stats": {
+      "maxHp": 92,
+      "attack": 14,
+      "moveSpeed": 2.65,
+      "expDrop": 30,
+      "battleGoldDrop": 0
+    },
+    "appearance": {
+      "bodyColor": "#FFA8D0",
+      "bellyColor": "#FFF4E8",
+      "accentColor": "#A5E3FF",
+      "eyeColor": "#3B2340",
+      "outlineColor": "#522C4A"
+    }
+  },
+  {
+    "id": "golem_ruin",
+    "name": "Golem Đá Cổ",
+    "archetype": "golem",
+    "element": "physical",
+    "isBoss": false,
+    "scale": 1.2,
+    "radius": 0.78,
+    "stats": {
+      "maxHp": 145,
+      "attack": 18,
+      "moveSpeed": 2.15,
+      "expDrop": 40,
+      "battleGoldDrop": 0
+    },
+    "appearance": {
+      "bodyColor": "#E8D4B7",
+      "bellyColor": "#FFF4E0",
+      "accentColor": "#FFAE52",
+      "eyeColor": "#5CE1E6",
+      "outlineColor": "#523B2B"
+    }
+  },
+  {
+    "id": "puglin_raider",
+    "name": "Chiến Binh Puglin",
+    "archetype": "puglin",
+    "element": "lightning",
+    "isBoss": false,
+    "modelPath": "/assets/models/enemies/puglin.glb",
+    "useSharedHumanoidAnims": true,
+    "scale": 1.05,
+    "radius": 0.6,
+    "stats": {
+      "maxHp": 74,
+      "attack": 12,
+      "moveSpeed": 3.15,
+      "expDrop": 26,
+      "battleGoldDrop": 0
+    },
+    "appearance": {
+      "bodyColor": "#A5F0A8",
+      "bellyColor": "#E2FCE0",
+      "accentColor": "#FFD166",
+      "eyeColor": "#3B2340",
+      "outlineColor": "#33543A"
+    }
+  },
+  {
+    "id": "puglin_ember",
+    "name": "Puglin Hỏa Nộ",
+    "archetype": "puglin",
+    "element": "fire",
+    "isBoss": false,
+    "modelPath": "/assets/models/enemies/puglin.glb",
+    "skinTexturePath": "/assets/models/enemies/skins/puglin_fire.png",
+    "useSharedHumanoidAnims": true,
+    "scale": 1.08,
+    "radius": 0.62,
+    "stats": {
+      "maxHp": 96,
+      "attack": 15,
+      "moveSpeed": 3.3,
+      "expDrop": 30,
+      "battleGoldDrop": 0
+    },
+    "appearance": {
+      "bodyColor": "#FF9E9E",
+      "bellyColor": "#FFE0E0",
+      "accentColor": "#FFD166",
+      "eyeColor": "#4A1C24",
+      "outlineColor": "#5E2630"
+    }
+  },
+  {
+    "id": "imp_flame",
+    "name": "Tiểu Quỷ Hỏa Diệm",
+    "archetype": "imp",
+    "element": "fire",
+    "isBoss": false,
+    "modelPath": "/assets/models/enemies/imp.glb",
+    "useSharedHumanoidAnims": true,
+    "scale": 1.08,
+    "radius": 0.58,
+    "stats": {
+      "maxHp": 86,
+      "attack": 15,
+      "moveSpeed": 3.55,
+      "expDrop": 32,
+      "battleGoldDrop": 0
+    },
+    "appearance": {
+      "bodyColor": "#FF7E75",
+      "bellyColor": "#FFD0C7",
+      "accentColor": "#FFE066",
+      "eyeColor": "#FFF59D",
+      "outlineColor": "#4A1A1A"
+    }
+  },
+  {
+    "id": "imp_frost",
+    "name": "Tiểu Quỷ Băng Giá",
+    "archetype": "imp",
+    "element": "ice",
+    "isBoss": false,
+    "modelPath": "/assets/models/enemies/imp.glb",
+    "skinTexturePath": "/assets/models/enemies/skins/imp_ice.png",
+    "useSharedHumanoidAnims": true,
+    "scale": 1.08,
+    "radius": 0.58,
+    "stats": {
+      "maxHp": 102,
+      "attack": 16,
+      "moveSpeed": 3.4,
+      "expDrop": 35,
+      "battleGoldDrop": 0
+    },
+    "appearance": {
+      "bodyColor": "#9CE3F8",
+      "bellyColor": "#E0F7FF",
+      "accentColor": "#BAE6FD",
+      "eyeColor": "#1E3A5F",
+      "outlineColor": "#284B63"
+    }
+  },
+  {
+    "id": "wasp_meadow",
+    "name": "Ong Phép Thảo Nguyên",
+    "archetype": "wasp",
+    "element": "wind",
+    "isBoss": false,
+    "modelPath": "/assets/models/enemies/wasp.glb",
+    "scale": 1.05,
+    "radius": 0.56,
+    "stats": {
+      "maxHp": 58,
+      "attack": 13,
+      "moveSpeed": 3.85,
+      "expDrop": 24,
+      "battleGoldDrop": 0
+    },
+    "appearance": {
+      "bodyColor": "#FFE082",
+      "bellyColor": "#FFF8DC",
+      "accentColor": "#A7F3D0",
+      "eyeColor": "#3D2B1F",
+      "outlineColor": "#594022"
+    }
+  },
+  {
+    "id": "frog_crystal",
+    "name": "Ếch Pha Lê Rừng",
+    "archetype": "frog",
+    "element": "ice",
+    "isBoss": false,
+    "modelPath": "/assets/models/enemies/frog.glb",
+    "scale": 1.05,
+    "radius": 0.58,
+    "stats": {
+      "maxHp": 84,
+      "attack": 12,
+      "moveSpeed": 2.95,
+      "expDrop": 28,
+      "battleGoldDrop": 0
+    },
+    "appearance": {
+      "bodyColor": "#A5E8D8",
+      "bellyColor": "#E8FFF9",
+      "accentColor": "#7DD3FC",
+      "eyeColor": "#254E58",
+      "outlineColor": "#2B594F"
+    }
+  },
+  {
+    "id": "spider_crypt",
+    "name": "Nhện Hầm Ngục",
+    "archetype": "spider",
+    "element": "dark",
+    "isBoss": false,
+    "modelPath": "/assets/models/enemies/spider.glb",
+    "scale": 1.08,
+    "radius": 0.64,
+    "stats": {
+      "maxHp": 110,
+      "attack": 17,
+      "moveSpeed": 3.5,
+      "expDrop": 36,
+      "battleGoldDrop": 0
+    },
+    "appearance": {
+      "bodyColor": "#C4B5FD",
+      "bellyColor": "#EDE9FE",
+      "accentColor": "#F472B6",
+      "eyeColor": "#FF6B9D",
+      "outlineColor": "#3D2B5C"
+    }
+  },
+  {
+    "id": "boss_slime_king",
+    "name": "Vua Slime Vương Miện",
+    "title": "Boss Chương 1 • Thảo Nguyên",
+    "archetype": "slime_boss",
+    "element": "fire",
+    "isBoss": true,
+    "modelPath": "/assets/models/enemies/slime_enemy.glb",
+    "scale": 2.3,
+    "radius": 1.38,
+    "stats": {
+      "maxHp": 1150,
+      "attack": 20,
+      "moveSpeed": 2.35,
+      "expDrop": 180,
+      "battleGoldDrop": 0
+    },
+    "bossAbilities": {
+      "slamCooldown": 4.8,
+      "slamTelegraphSeconds": 1.2,
+      "slamRadius": 4.2,
+      "slamDamageMultiplier": 1.4
+    },
+    "appearance": {
+      "bodyColor": "#FFA6B8",
+      "bellyColor": "#FFE0E6",
+      "accentColor": "#FFD166",
+      "eyeColor": "#4A1E2F",
+      "outlineColor": "#5E2538"
+    }
+  },
+  {
+    "id": "boss_moon_wolf",
+    "name": "Cự Lang Nguyệt Ảnh",
+    "title": "Boss Chương 2 • Rừng Phép",
+    "archetype": "wolf_boss",
+    "element": "dark",
+    "isBoss": true,
+    "modelPath": "/assets/models/enemies/wolf.glb",
+    "scale": 2.1,
+    "radius": 1.3,
+    "stats": {
+      "maxHp": 1950,
+      "attack": 26,
+      "moveSpeed": 3.1,
+      "expDrop": 260,
+      "battleGoldDrop": 0
+    },
+    "bossAbilities": {
+      "slamCooldown": 4.2,
+      "slamTelegraphSeconds": 1.1,
+      "slamRadius": 4.6,
+      "slamDamageMultiplier": 1.5
+    },
+    "appearance": {
+      "bodyColor": "#A58AE8",
+      "bellyColor": "#F2ECFF",
+      "accentColor": "#7CE8FF",
+      "eyeColor": "#FFE066",
+      "outlineColor": "#332054"
+    }
+  },
+  {
+    "id": "boss_ancient_guardian",
+    "name": "Vệ Thần Cổ Đại",
+    "title": "Boss Chương 3 • Tàn Tích",
+    "archetype": "golem_boss",
+    "element": "light",
+    "isBoss": true,
+    "scale": 2.35,
+    "radius": 1.5,
+    "stats": {
+      "maxHp": 3100,
+      "attack": 32,
+      "moveSpeed": 2.25,
+      "expDrop": 360,
+      "battleGoldDrop": 0
+    },
+    "bossAbilities": {
+      "slamCooldown": 4.5,
+      "slamTelegraphSeconds": 1.15,
+      "slamRadius": 5.0,
+      "slamDamageMultiplier": 1.55
+    },
+    "appearance": {
+      "bodyColor": "#F2DBB8",
+      "bellyColor": "#FFF6E5",
+      "accentColor": "#FF9F43",
+      "eyeColor": "#5CE1E6",
+      "outlineColor": "#543928"
+    }
+  }
+]

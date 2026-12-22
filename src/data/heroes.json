@@ -1,0 +1,529 @@
+[
+  {
+    "id": "aria_starblade",
+    "name": "Aria",
+    "title": "Kiếm Sĩ Ánh Sao",
+    "element": "light",
+    "rarity": "epic",
+    "weaponName": "Tinh Quang Kiếm",
+    "weaponType": "sword",
+    "attackStyle": "melee_arc",
+    "signatureSkill": "Trảm Nguyệt Cung — Tự động tung nhát kiếm hình cung phát sáng về phía quái gần nhất.",
+    "linkedSkill": {
+      "name": "Kiếm Ý Ánh Sao",
+      "icon": "✨",
+      "description": "Liên kết đồng đội tăng +12% sát thương đòn kiếm thường."
+    },
+    "cbSkill": {
+      "name": "Trảm Nguyệt Cung",
+      "icon": "🌙",
+      "description": "Chém vòng cung ánh sao rộng phía trước, gây sát thương lan.",
+      "cooldown": 1.0
+    },
+    "tkSkill": {
+      "name": "Thiên Hà Kiếm Vũ",
+      "icon": "🌠",
+      "description": "Triệu hồi mưa ánh sao quét sạch đàn quái quanh Aria.",
+      "cooldown": 8.0
+    },
+    "starMilestones": [
+      { "star": 1, "icon": "⚔️", "description": "Toàn bộ ST của Anh Hùng này +10%.", "dmgBonusPct": 0.1 },
+      { "star": 2, "icon": "🌙", "description": "Mở rộng góc chém Trảm Nguyệt Cung thêm +15%.", "dmgBonusPct": 0.1 },
+      { "star": 3, "icon": "✨", "description": "Mở khóa kiếm khí phát sáng tầm xa trên mỗi nhát chém." },
+      { "star": 4, "icon": "💥", "description": "Toàn bộ ST +15%, tỷ lệ Chí Mạng +8%.", "dmgBonusPct": 0.15 },
+      { "star": 5, "icon": "🌠", "description": "Mỗi 4 nhát kiếm phóng thêm 1 Tinh Quang Trảm gây 120% ST." }
+    ],
+    "maxStars": 5,
+    "passives": [
+      {
+        "level": 1,
+        "unlockStar": 1,
+        "name": "Ánh Sao Khởi Nguyên",
+        "icon": "✨",
+        "description": "Tăng 12% sát thương đòn đánh thường bằng Tinh Quang Kiếm.",
+        "visualLabel": "Hào quang sao vàng nhẹ",
+        "auraColor": "#FDE68A",
+        "effects": { "normalAttackDmgPct": 0.12 }
+      },
+      {
+        "level": 2,
+        "unlockStar": 2,
+        "name": "Nhịp Kiếm Tinh Tú",
+        "icon": "⚡",
+        "description": "Giảm 12% thời gian hồi chiêu kỹ năng và tăng 10% tốc đánh.",
+        "visualLabel": "Vệt kiếm ánh kim",
+        "auraColor": "#FCD34D",
+        "effects": { "skillCooldownReductionPct": 0.12, "attackSpeedPct": 0.1 }
+      },
+      {
+        "level": 3,
+        "unlockStar": 3,
+        "name": "Thánh Quang Hộ Thể",
+        "icon": "🌟",
+        "description": "Tăng 18% sát thương kỹ năng và 12% tốc độ di chuyển.",
+        "visualLabel": "Vòng sao hộ thể",
+        "auraColor": "#FBBF24",
+        "effects": { "skillDmgPct": 0.18, "moveSpeedPct": 0.12 }
+      },
+      {
+        "level": 4,
+        "unlockStar": 4,
+        "name": "Tinh Hà Chí Mạng",
+        "icon": "💥",
+        "description": "Tăng 12% tỷ lệ Chí Mạng và cường hóa phạm vi kỹ năng.",
+        "visualLabel": "Tia sao rực sáng",
+        "auraColor": "#F59E0B",
+        "effects": { "critRateBonus": 0.12, "enhancedSkills": true }
+      },
+      {
+        "level": 5,
+        "unlockStar": 5,
+        "name": "Thiên Hà Giáng Thế",
+        "icon": "🌠",
+        "description": "Tăng 28% sát thương diện rộng cho toàn bộ kỹ năng ánh sao.",
+        "visualLabel": "Cánh sao rực rỡ",
+        "auraColor": "#EAB308",
+        "effects": { "aoeDmgPct": 0.28 }
+      }
+    ],
+    "supportAuraText": "+14 Công & +4% Chí Mạng khi hỗ trợ",
+    "supportBonus": { "attack": 14, "critRate": 0.04 },
+    "unlockedByDefault": true,
+    "unlockShardCost": 12,
+    "modelPath": "/assets/models/heroes/knight.glb",
+    "spritePath": "/assets/art/knight_aria.png",
+    "stats": {
+      "maxHp": 130,
+      "attack": 24,
+      "attackSpeed": 1.4,
+      "attackRange": 4.5,
+      "moveSpeed": 5.8,
+      "critRate": 0.14,
+      "critMultiplier": 1.65,
+      "armor": 2
+    },
+    "appearance": {
+      "skinColor": "#FFE6D5",
+      "hairColor": "#FFB3D9",
+      "hairStyle": "twintails",
+      "eyeColor": "#7B61FF",
+      "outfitPrimary": "#FFF5FA",
+      "outfitSecondary": "#C4B5FD",
+      "armorTrim": "#FFD670",
+      "capeColor": "#F9A8D4",
+      "bootColor": "#9F7AEA",
+      "hatType": "tiara",
+      "weaponBladeColor": "#FFF3A1",
+      "weaponGlowColor": "#FFD166",
+      "outlineColor": "#4E344D"
+    }
+  },
+  {
+    "id": "kaito_monk",
+    "name": "Kaito",
+    "title": "Quyền Sư Lôi Phong",
+    "element": "physical",
+    "elementIconOverride": "🥊",
+    "rarity": "epic",
+    "weaponName": "Quyền Giáp Gai Bạc",
+    "weaponType": "gloves",
+    "attackStyle": "melee_flurry",
+    "signatureSkill": "Thể Thuật Bát Môn — Lá Xoáy Phong, Nhập Thân Tốc Kích, Mộc Diệp Thăng Phong & Tuyệt kỹ Triều Khổng Tước!",
+    "linkedSkill": {
+      "name": "Bát Môn Độn Giáp",
+      "icon": "🥊",
+      "description": "Mở khóa 8 tầng Passive ngoài trận (Khai Môn → Tử Môn), giữ hào quang liên tục khi thi triển thể thuật."
+    },
+    "cbSkill": {
+      "name": "Lá Xoáy Phong / Tốc Kích / Thăng Phong",
+      "icon": "🌪️",
+      "description": "3 bộ Thể Thuật tiến hóa Lv1 → Lv6 (Hổ Xanh, Flash Impact, Sky Breaker) trong trận.",
+      "cooldown": 1.2
+    },
+    "tkSkill": {
+      "name": "Triều Khổng Tước (Morning Peacock)",
+      "icon": "🦚",
+      "description": "4 giai đoạn: Khai Môn tụ lực → Tốc kích dư ảnh → Đấm liên hoàn phóng mưa cầu lửa đuôi công → Bùng nổ diện rộng!",
+      "cooldown": 8.5
+    },
+    "starMilestones": [
+      { "star": 1, "icon": "🟢", "description": "Khai Môn: Tăng 15% ST đòn đánh thường (Aura xanh nhẹ).", "dmgBonusPct": 0.1 },
+      { "star": 2, "icon": "🌀", "description": "Hưu Môn: Tăng hồi năng lượng & giảm 18% hồi chiêu.", "dmgBonusPct": 0.1 },
+      { "star": 3, "icon": "🔴", "description": "Sinh Môn: Tăng 20% tốc độ di chuyển & tốc độ đánh.", "dmgBonusPct": 0.1 },
+      { "star": 4, "icon": "🔥", "description": "Thương Môn: Tăng 25% sát thương kỹ năng (Aura mạnh, cơ thể rung).", "dmgBonusPct": 0.15 },
+      { "star": 5, "icon": "💨", "description": "Đỗ Môn: Tăng chí mạng & hất tung kẻ địch (Dư ảnh khi di chuyển)." },
+      { "star": 6, "icon": "💚", "description": "Cảnh Môn: Tăng mạnh tốc độ & mở cường hóa kỹ năng (Aura xanh lá)." },
+      { "star": 7, "icon": "💙", "description": "Kinh Môn: Tăng ST diện rộng & mở đòn đánh khí nén (Aura xanh lam)." },
+      { "star": 8, "icon": "🩸", "description": "Tử Môn: Bộc phát sức mạnh cực đại trong thời gian ngắn (Huyết khí đỏ như lửa)." }
+    ],
+    "maxStars": 8,
+    "passives": [
+      {
+        "level": 1,
+        "unlockStar": 1,
+        "name": "Khai Môn",
+        "icon": "🟢",
+        "description": "Tăng 15% sát thương đòn đánh thường",
+        "visualLabel": "Aura xanh nhẹ",
+        "auraColor": "#6EE7B7",
+        "spritePath": "/assets/heroes/kaito_gates/gate_1_open.png",
+        "effects": { "normalAttackDmgPct": 0.15 }
+      },
+      {
+        "level": 2,
+        "unlockStar": 2,
+        "name": "Hưu Môn",
+        "icon": "🌀",
+        "description": "Tăng tốc độ hồi năng lượng và giảm thời gian hồi chiêu (-18%)",
+        "visualLabel": "Chakra lan quanh cơ thể",
+        "auraColor": "#60A5FA",
+        "spritePath": "/assets/heroes/kaito_gates/gate_2_heal.png",
+        "effects": { "skillCooldownReductionPct": 0.18 }
+      },
+      {
+        "level": 3,
+        "unlockStar": 3,
+        "name": "Sinh Môn",
+        "icon": "🔴",
+        "description": "Tăng 20% tốc độ di chuyển và tốc độ đánh",
+        "visualLabel": "Da đỏ, khí đỏ nhạt",
+        "auraColor": "#F87171",
+        "spritePath": "/assets/heroes/kaito_gates/gate_3_life.png",
+        "effects": { "moveSpeedPct": 0.2, "attackSpeedPct": 0.2 }
+      },
+      {
+        "level": 4,
+        "unlockStar": 4,
+        "name": "Thương Môn",
+        "icon": "🔥",
+        "description": "Tăng 25% sát thương kỹ năng",
+        "visualLabel": "Aura mạnh, cơ thể rung",
+        "auraColor": "#FB7185",
+        "spritePath": "/assets/heroes/kaito_gates/gate_4_pain.png",
+        "effects": { "skillDmgPct": 0.25, "bodyShakeAura": true }
+      },
+      {
+        "level": 5,
+        "unlockStar": 5,
+        "name": "Đỗ Môn",
+        "icon": "💨",
+        "description": "Đòn đánh có cơ hội gây chí mạng (+15%) và hất tung kẻ địch",
+        "visualLabel": "Dư ảnh khi di chuyển",
+        "auraColor": "#34D399",
+        "spritePath": "/assets/heroes/kaito_gates/gate_5_limit.png",
+        "effects": { "critRateBonus": 0.15, "knockupChance": 0.32, "afterimageTrail": true }
+      },
+      {
+        "level": 6,
+        "unlockStar": 6,
+        "name": "Cảnh Môn",
+        "icon": "💚",
+        "description": "Tăng mạnh tốc độ (+25% chạy & đánh), mở cường hóa kỹ năng",
+        "visualLabel": "Aura xanh lá",
+        "auraColor": "#4ADE80",
+        "spritePath": "/assets/heroes/kaito_gates/gate_6_view.png",
+        "effects": { "moveSpeedPct": 0.25, "attackSpeedPct": 0.25, "enhancedSkills": true }
+      },
+      {
+        "level": 7,
+        "unlockStar": 7,
+        "name": "Kinh Môn",
+        "icon": "💙",
+        "description": "Tăng 35% sát thương diện rộng, mở đòn đánh khí nén xuyên địch",
+        "visualLabel": "Aura xanh lam",
+        "auraColor": "#3B82F6",
+        "spritePath": "/assets/heroes/kaito_gates/gate_7_wonder.png",
+        "effects": { "aoeDmgPct": 0.35, "compressedAirWave": true }
+      },
+      {
+        "level": 8,
+        "unlockStar": 8,
+        "name": "Tử Môn",
+        "icon": "🩸",
+        "description": "Tăng sức mạnh cực lớn trong thời gian ngắn (+80% ST, +35% tốc mỗi 15s)",
+        "visualLabel": "Huyết khí đỏ như lửa",
+        "auraColor": "#EF4444",
+        "spritePath": "/assets/heroes/kaito_gates/gate_8_death.png",
+        "effects": { "deathGateBurst": true }
+      }
+    ],
+    "supportAuraText": "+18 Công & +10% Tốc Đánh khi hỗ trợ",
+    "supportBonus": { "attack": 18, "attackSpeed": 0.1 },
+    "unlockedByDefault": false,
+    "unlockShardCost": 12,
+    "modelPath": null,
+    "spritePath": "/assets/heroes/kaito_monk.png",
+    "spriteAnims": {
+      "idle": [
+        "/assets/heroes/kaito_frames/idle_1.png",
+        "/assets/heroes/kaito_frames/idle_2.png",
+        "/assets/heroes/kaito_frames/idle_3.png"
+      ],
+      "run": [
+        "/assets/heroes/kaito_frames/run_1.png",
+        "/assets/heroes/kaito_frames/run_2.png",
+        "/assets/heroes/kaito_frames/run_3.png",
+        "/assets/heroes/kaito_frames/run_4.png"
+      ],
+      "attack": [
+        "/assets/heroes/kaito_frames/atk_1.png",
+        "/assets/heroes/kaito_frames/atk_2.png",
+        "/assets/heroes/kaito_frames/atk_3.png",
+        "/assets/heroes/kaito_frames/atk_kick.png"
+      ],
+      "ultimate": [
+        "/assets/heroes/kaito_frames/ult_1.png",
+        "/assets/heroes/kaito_frames/ult_2.png",
+        "/assets/heroes/kaito_frames/ult_dash.png",
+        "/assets/heroes/kaito_frames/slam.png"
+      ]
+    },
+    "stats": {
+      "maxHp": 145,
+      "attack": 26,
+      "attackSpeed": 1.65,
+      "attackRange": 4.2,
+      "moveSpeed": 6.1,
+      "critRate": 0.16,
+      "critMultiplier": 1.72,
+      "armor": 3
+    },
+    "appearance": {
+      "skinColor": "#F9D6BC",
+      "hairColor": "#272220",
+      "hairStyle": "bob",
+      "eyeColor": "#3D2618",
+      "outfitPrimary": "#3D8C4F",
+      "outfitSecondary": "#2C6B3B",
+      "armorTrim": "#F57C00",
+      "capeColor": "#FF8F00",
+      "bootColor": "#345995",
+      "hatType": "none",
+      "weaponBladeColor": "#E5E7EB",
+      "weaponGlowColor": "#FFB74D",
+      "outlineColor": "#361F15"
+    }
+  },
+  {
+    "id": "lina_frostmage",
+    "name": "Lina",
+    "title": "Pháp Sư Tuyết Hoa",
+    "element": "ice",
+    "rarity": "epic",
+    "weaponName": "Trượng Băng Tinh",
+    "weaponType": "staff",
+    "attackStyle": "ranged_frost",
+    "signatureSkill": "Băng Tinh Tiễn — Bắn cầu băng tầm xa nổ nhẹ và làm chậm kẻ địch.",
+    "linkedSkill": {
+      "name": "Hàn Khí Hộ Thể",
+      "icon": "❄️",
+      "description": "Tăng hiệu quả làm chậm băng thêm +15%."
+    },
+    "cbSkill": {
+      "name": "Băng Tinh Tiễn",
+      "icon": "🧊",
+      "description": "Bắn cầu băng tầm xa nổ lan và làm chậm quái trúng đòn.",
+      "cooldown": 1.0
+    },
+    "tkSkill": {
+      "name": "Bão Tuyết Hoa Hồng",
+      "icon": "🌨️",
+      "description": "Đóng băng diện rộng kẻ địch quanh vùng mục tiêu.",
+      "cooldown": 8.0
+    },
+    "starMilestones": [
+      { "star": 1, "icon": "❄️", "description": "Toàn bộ ST của Anh Hùng này +10%.", "dmgBonusPct": 0.1 },
+      { "star": 2, "icon": "🧊", "description": "Toàn bộ ST +10%, tăng thời gian làm chậm.", "dmgBonusPct": 0.1 },
+      { "star": 3, "icon": "💎", "description": "Cầu băng nổ diện rộng lớn hơn +25%." },
+      { "star": 4, "icon": "🌬️", "description": "Toàn bộ ST +15%, tăng tốc độ bắn +12%.", "dmgBonusPct": 0.15 },
+      { "star": 5, "icon": "🌨️", "description": "Mỗi 4 phát bắn phóng thêm 2 Băng Tiễn phụ." }
+    ],
+    "maxStars": 5,
+    "passives": [
+      { "level": 1, "unlockStar": 1, "name": "Hàn Khí Sơ Khai", "icon": "❄️", "description": "Tăng 12% sát thương đòn đánh thường hệ Băng.", "visualLabel": "Sương băng nhẹ", "auraColor": "#7DD3FC", "effects": { "normalAttackDmgPct": 0.12 } },
+      { "level": 2, "unlockStar": 2, "name": "Băng Tâm Tĩnh Lặng", "icon": "🧊", "description": "Giảm 14% thời gian hồi chiêu kỹ năng.", "visualLabel": "Tinh thể băng quay", "auraColor": "#38BDF8", "effects": { "skillCooldownReductionPct": 0.14 } },
+      { "level": 3, "unlockStar": 3, "name": "Tuyết Hoa Nở Rộ", "icon": "💎", "description": "Tăng 20% sát thương diện rộng.", "visualLabel": "Bông tuyết tỏa sáng", "auraColor": "#0EA5E9", "effects": { "aoeDmgPct": 0.2 } },
+      { "level": 4, "unlockStar": 4, "name": "Gió Lạnh Cực Bắc", "icon": "🌬️", "description": "Tăng 15% tốc đánh và cường hóa kỹ năng.", "visualLabel": "Vòng gió băng", "auraColor": "#0284C7", "effects": { "attackSpeedPct": 0.15, "enhancedSkills": true } },
+      { "level": 5, "unlockStar": 5, "name": "Bão Tuyết Vĩnh Cửu", "icon": "🌨️", "description": "Tăng 25% sát thương kỹ năng toàn trận.", "visualLabel": "Hào quang băng lam", "auraColor": "#3B82F6", "effects": { "skillDmgPct": 0.25 } }
+    ],
+    "supportAuraText": "+10% Tốc Đánh & +25 HP khi hỗ trợ",
+    "supportBonus": { "attackSpeed": 0.1, "maxHp": 25 },
+    "unlockedByDefault": false,
+    "unlockShardCost": 12,
+    "modelPath": "/assets/models/heroes/mage.glb",
+    "spritePath": null,
+    "stats": {
+      "maxHp": 115,
+      "attack": 27,
+      "attackSpeed": 1.25,
+      "attackRange": 7.6,
+      "moveSpeed": 5.5,
+      "critRate": 0.16,
+      "critMultiplier": 1.7,
+      "armor": 1
+    },
+    "appearance": {
+      "skinColor": "#FFEBE0",
+      "hairColor": "#A5E3FF",
+      "hairStyle": "bob",
+      "eyeColor": "#2563EB",
+      "outfitPrimary": "#E0F7FF",
+      "outfitSecondary": "#93C5FD",
+      "armorTrim": "#FFF9D6",
+      "capeColor": "#7DD3FC",
+      "bootColor": "#60A5FA",
+      "hatType": "witch",
+      "weaponBladeColor": "#BAE6FD",
+      "weaponGlowColor": "#38BDF8",
+      "outlineColor": "#2C4563"
+    }
+  },
+  {
+    "id": "kael_flameblade",
+    "name": "Kael",
+    "title": "Kiếm Sĩ Hỏa Diệm",
+    "element": "fire",
+    "rarity": "legendary",
+    "weaponName": "Đại Kiếm Phượng Hoàng",
+    "weaponType": "greatsword",
+    "attackStyle": "melee_fire",
+    "signatureSkill": "Hỏa Long Trảm — Chém lửa rộng cực mạnh đốt cháy đàn quái phía trước.",
+    "linkedSkill": {
+      "name": "Huyết Hỏa Chiến Ý",
+      "icon": "🔥",
+      "description": "Tăng +15% sát thương chí mạng cho bản thân."
+    },
+    "cbSkill": {
+      "name": "Hỏa Long Trảm",
+      "icon": "⚔️",
+      "description": "Vung đại kiếm lửa chém góc rộng 195° thiêu đốt kẻ địch.",
+      "cooldown": 1.1
+    },
+    "tkSkill": {
+      "name": "Phượng Hoàng Liệt Diễm",
+      "icon": "☄️",
+      "description": "Nổ sóng lửa cực lớn xung quanh Kael gây sát thương chí mạng.",
+      "cooldown": 7.5
+    },
+    "starMilestones": [
+      { "star": 1, "icon": "🔥", "description": "Toàn bộ ST của Anh Hùng này +12%.", "dmgBonusPct": 0.12 },
+      { "star": 2, "icon": "⚔️", "description": "Toàn bộ ST +12%, tăng giáp +3.", "dmgBonusPct": 0.12 },
+      { "star": 3, "icon": "💥", "description": "Chém lửa có cơ hội gây nổ thiêu đốt lan." },
+      { "star": 4, "icon": "🌋", "description": "Toàn bộ ST +18%, tỷ lệ Chí Mạng +10%.", "dmgBonusPct": 0.18 },
+      { "star": 5, "icon": "☄️", "description": "Mỗi 4 đòn chém triệu hồi sóng lửa Phượng Hoàng 130% ST." }
+    ],
+    "maxStars": 5,
+    "passives": [
+      { "level": 1, "unlockStar": 1, "name": "Hỏa Hồn Bùng Cháy", "icon": "🔥", "description": "Tăng 15% sát thương đòn đánh thường.", "visualLabel": "Tia lửa nhẹ", "auraColor": "#FDBA74", "effects": { "normalAttackDmgPct": 0.15 } },
+      { "level": 2, "unlockStar": 2, "name": "Thiết Giáp Viêm Long", "icon": "⚔️", "description": "Tăng 15% tốc độ đánh và 10% tốc chạy.", "visualLabel": "Ngọn lửa bao quanh", "auraColor": "#FB923C", "effects": { "attackSpeedPct": 0.15, "moveSpeedPct": 0.1 } },
+      { "level": 3, "unlockStar": 3, "name": "Bạo Liệt Hỏa Diễm", "icon": "💥", "description": "Tăng 22% sát thương kỹ năng.", "visualLabel": "Lửa cam rực cháy", "auraColor": "#F97316", "effects": { "skillDmgPct": 0.22 } },
+      { "level": 4, "unlockStar": 4, "name": "Nộ Khí Phượng Hoàng", "icon": "🌋", "description": "Tăng 14% tỷ lệ Chí Mạng và hất tung kẻ địch.", "visualLabel": "Hỏa khí rung chuyển", "auraColor": "#EA580C", "effects": { "critRateBonus": 0.14, "knockupChance": 0.22 } },
+      { "level": 5, "unlockStar": 5, "name": "Liệt Diễm Tận Thế", "icon": "☄️", "description": "Tăng 30% sát thương diện rộng và cường hóa kỹ năng.", "visualLabel": "Cánh lửa phượng hoàng", "auraColor": "#EF4444", "effects": { "aoeDmgPct": 0.3, "enhancedSkills": true } }
+    ],
+    "supportAuraText": "+22 Công & +6% Chí Mạng khi hỗ trợ",
+    "supportBonus": { "attack": 22, "critRate": 0.06 },
+    "unlockedByDefault": false,
+    "unlockShardCost": 18,
+    "modelPath": "/assets/models/heroes/barbarian.glb",
+    "spritePath": null,
+    "stats": {
+      "maxHp": 150,
+      "attack": 31,
+      "attackSpeed": 1.22,
+      "attackRange": 5.1,
+      "moveSpeed": 5.6,
+      "critRate": 0.18,
+      "critMultiplier": 1.8,
+      "armor": 4
+    },
+    "appearance": {
+      "skinColor": "#FFE2CC",
+      "hairColor": "#FF8C73",
+      "hairStyle": "spiky",
+      "eyeColor": "#EA580C",
+      "outfitPrimary": "#FFF1E6",
+      "outfitSecondary": "#FF9E8A",
+      "armorTrim": "#FFD166",
+      "capeColor": "#FF758F",
+      "bootColor": "#B45309",
+      "hatType": "crown",
+      "weaponBladeColor": "#FFAE70",
+      "weaponGlowColor": "#FF6B4A",
+      "outlineColor": "#592A2A"
+    }
+  },
+  {
+    "id": "miko_sunpriest",
+    "name": "Miko",
+    "title": "Vu Nữ Ánh Sáng",
+    "element": "wind",
+    "rarity": "rare",
+    "weaponName": "Linh Chuông Hoa Anh Đào",
+    "weaponType": "bell",
+    "attackStyle": "ranged_heal",
+    "signatureSkill": "Thánh Quang Cầu — Bắn cầu sáng tầm xa, mỗi 4 đòn hồi máu cho bản thân & Nhà Chính.",
+    "linkedSkill": {
+      "name": "Chuông Gió An Lành",
+      "icon": "🍃",
+      "description": "Tăng +10% hồi máu và tốc độ di chuyển."
+    },
+    "cbSkill": {
+      "name": "Thánh Quang Cầu",
+      "icon": "🔔",
+      "description": "Bắn cầu sáng dẫn đường và hồi phục HP theo chu kỳ.",
+      "cooldown": 0.9
+    },
+    "tkSkill": {
+      "name": "Vũ Điệu Hoa Đào",
+      "icon": "🌸",
+      "description": "Tạo vòng hoa chúc phúc hồi máu và đẩy lùi quái.",
+      "cooldown": 8.0
+    },
+    "starMilestones": [
+      { "star": 1, "icon": "🍃", "description": "Toàn bộ ST của Anh Hùng này +10%.", "dmgBonusPct": 0.1 },
+      { "star": 2, "icon": "💖", "description": "Tăng lượng hồi máu mỗi chu kỳ thêm +25%.", "dmgBonusPct": 0.08 },
+      { "star": 3, "icon": "🔔", "description": "Đòn hồi máu đồng thời hồi 5% HP cho Nhà Chính." },
+      { "star": 4, "icon": "✨", "description": "Toàn bộ ST +15%, tăng +10% Vàng Trận.", "dmgBonusPct": 0.15 },
+      { "star": 5, "icon": "🌸", "description": "Cầu Thánh Quang nổ lan gây sát thương 2 mục tiêu gần nhất." }
+    ],
+    "maxStars": 5,
+    "passives": [
+      { "level": 1, "unlockStar": 1, "name": "Làn Gió Ban Mai", "icon": "🍃", "description": "Tăng 12% sát thương đòn đánh thường và 10% tốc chạy.", "visualLabel": "Lá xanh xoay nhẹ", "auraColor": "#86EFAC", "effects": { "normalAttackDmgPct": 0.12, "moveSpeedPct": 0.1 } },
+      { "level": 2, "unlockStar": 2, "name": "Chuông Linh Ngân Vang", "icon": "🔔", "description": "Giảm 15% thời gian hồi chiêu kỹ năng.", "visualLabel": "Sóng chuông ngọc", "auraColor": "#4ADE80", "effects": { "skillCooldownReductionPct": 0.15 } },
+      { "level": 3, "unlockStar": 3, "name": "Chúc Phúc Hoa Đào", "icon": "💖", "description": "Tăng 18% tốc độ đánh và 18% sát thương kỹ năng.", "visualLabel": "Cánh hoa bay quanh", "auraColor": "#F9A8D4", "effects": { "attackSpeedPct": 0.18, "skillDmgPct": 0.18 } },
+      { "level": 4, "unlockStar": 4, "name": "Thánh Phong Hộ Mệnh", "icon": "✨", "description": "Cường hóa phạm vi kỹ năng và tăng 10% chí mạng.", "visualLabel": "Vòng gió ánh sáng", "auraColor": "#34D399", "effects": { "enhancedSkills": true, "critRateBonus": 0.1 } },
+      { "level": 5, "unlockStar": 5, "name": "Vũ Điệu Ngàn Hoa", "icon": "🌸", "description": "Tăng 25% sát thương diện rộng toàn đội hình.", "visualLabel": "Hào quang anh đào", "auraColor": "#F472B6", "effects": { "aoeDmgPct": 0.25 } }
+    ],
+    "supportAuraText": "+45 HP & +12% Vàng Trận khi hỗ trợ",
+    "supportBonus": { "maxHp": 45, "goldBonus": 0.12 },
+    "unlockedByDefault": false,
+    "unlockShardCost": 12,
+    "modelPath": "/assets/models/heroes/rogue.glb",
+    "spritePath": null,
+    "stats": {
+      "maxHp": 135,
+      "attack": 21,
+      "attackSpeed": 1.45,
+      "attackRange": 7.2,
+      "moveSpeed": 5.9,
+      "critRate": 0.12,
+      "critMultiplier": 1.6,
+      "armor": 3
+    },
+    "appearance": {
+      "skinColor": "#FFECE2",
+      "hairColor": "#FFE08A",
+      "hairStyle": "ponytail",
+      "eyeColor": "#10B981",
+      "outfitPrimary": "#FFFDF5",
+      "outfitSecondary": "#9DE8B8",
+      "armorTrim": "#FFB3C6",
+      "capeColor": "#B9F6CA",
+      "bootColor": "#F472B6",
+      "hatType": "ribbon",
+      "weaponBladeColor": "#FFF6B8",
+      "weaponGlowColor": "#A7F3D0",
+      "outlineColor": "#3A4E42"
+    }
+  }
+]

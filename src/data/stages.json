@@ -1,0 +1,294 @@
+[
+  {
+    "id": "chapter_1_meadow",
+    "chapter": 1,
+    "name": "Thảo Nguyên Ánh Sao",
+    "subtitle": "Chương 1 • 6 Round",
+    "theme": "pastel_meadow",
+    "palette": {
+      "skyColor": "#E8F6FF",
+      "grassA": "#B8F0BE",
+      "grassB": "#C4F5C7",
+      "grassTuft": "#9FE2A8",
+      "ringColor": "#FFE5EC",
+      "treeColors": ["#9CE8B8", "#FFB7D5", "#B9F2D0", "#FFD6A5", "#D6C4FF"],
+      "stoneColor": "#E8E4F3"
+    },
+    "arenaRadius": 22,
+    "roundCount": 6,
+    "baseRoundIncome": 3,
+    "battleGoldToMetaRate": 4.0,
+    "clearBonusGold": 220,
+    "clearBonusGems": 40,
+    "recommendedPower": 180,
+    "rounds": [
+      {
+        "round": 1,
+        "name": "Khởi Động Thảo Nguyên",
+        "isBossRound": false,
+        "hpScale": 0.9,
+        "atkScale": 0.9,
+        "bonusIncome": 0,
+        "subWaves": [
+          { "delay": 0.4, "enemies": [{ "id": "goblin_club", "count": 3 }, { "id": "slime_meadow", "count": 2 }, { "id": "puglin_raider", "count": 2 }] },
+          { "delay": 4.2, "enemies": [{ "id": "goblin_club", "count": 3 }, { "id": "wasp_meadow", "count": 2 }] }
+        ]
+      },
+      {
+        "round": 2,
+        "name": "Đàn Sói & Tiểu Quỷ",
+        "isBossRound": false,
+        "hpScale": 1.05,
+        "atkScale": 1.0,
+        "bonusIncome": 1,
+        "subWaves": [
+          { "delay": 0.4, "enemies": [{ "id": "goblin_club", "count": 3 }, { "id": "wolf_forest", "count": 2 }, { "id": "imp_flame", "count": 2 }] },
+          { "delay": 4.5, "enemies": [{ "id": "puglin_raider", "count": 3 }, { "id": "frog_crystal", "count": 2 }] }
+        ]
+      },
+      {
+        "round": 3,
+        "name": "Bao Vây Thảo Nguyên",
+        "isBossRound": false,
+        "hpScale": 1.2,
+        "atkScale": 1.08,
+        "bonusIncome": 1,
+        "subWaves": [
+          { "delay": 0.4, "enemies": [{ "id": "slime_meadow", "count": 5 }, { "id": "imp_flame", "count": 3 }, { "id": "puglin_raider", "count": 3 }] },
+          { "delay": 4.2, "enemies": [{ "id": "slime_meadow", "count": 4 }, { "id": "wolf_forest", "count": 4 }] }
+        ]
+      },
+      {
+        "round": 4,
+        "name": "Bầy Sói Hoàng Hôn",
+        "isBossRound": false,
+        "hpScale": 1.38,
+        "atkScale": 1.15,
+        "bonusIncome": 2,
+        "subWaves": [
+          { "delay": 0.4, "enemies": [{ "id": "wolf_forest", "count": 5 }, { "id": "imp_flame", "count": 4 }, { "id": "slime_meadow", "count": 4 }] },
+          { "delay": 3.8, "enemies": [{ "id": "wolf_forest", "count": 5 }, { "id": "puglin_raider", "count": 5 }] }
+        ]
+      },
+      {
+        "round": 5,
+        "name": "Cận Vệ Vua Slime",
+        "isBossRound": false,
+        "hpScale": 1.55,
+        "atkScale": 1.22,
+        "bonusIncome": 2,
+        "subWaves": [
+          { "delay": 0.4, "enemies": [{ "id": "slime_meadow", "count": 6 }, { "id": "imp_flame", "count": 4 }, { "id": "wolf_forest", "count": 4 }] },
+          { "delay": 3.5, "enemies": [{ "id": "puglin_raider", "count": 5 }, { "id": "wolf_forest", "count": 5 }] },
+          { "delay": 6.5, "enemies": [{ "id": "imp_flame", "count": 4 }, { "id": "wolf_forest", "count": 3 }] }
+        ]
+      },
+      {
+        "round": 6,
+        "name": "Vua Slime Vương Miện",
+        "isBossRound": true,
+        "hpScale": 1.0,
+        "atkScale": 1.0,
+        "bonusIncome": 3,
+        "subWaves": [
+          { "delay": 0.5, "enemies": [{ "id": "boss_slime_king", "count": 1 }, { "id": "slime_meadow", "count": 4 }, { "id": "puglin_raider", "count": 2 }] },
+          { "delay": 6.0, "enemies": [{ "id": "imp_flame", "count": 3 }, { "id": "wolf_forest", "count": 3 }] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chapter_2_forest",
+    "chapter": 2,
+    "name": "Rừng Phép Thuật",
+    "subtitle": "Chương 2 • 6 Round",
+    "theme": "pastel_forest",
+    "palette": {
+      "skyColor": "#EFE8FF",
+      "grassA": "#B8E6E0",
+      "grassB": "#C7EFEA",
+      "grassTuft": "#9AD4CE",
+      "ringColor": "#D6C4FF",
+      "treeColors": ["#C3A6F0", "#9CE3F8", "#FFB3D9", "#A5F3CE"],
+      "stoneColor": "#DCD0F5"
+    },
+    "arenaRadius": 22,
+    "roundCount": 6,
+    "baseRoundIncome": 4,
+    "battleGoldToMetaRate": 4.5,
+    "clearBonusGold": 380,
+    "clearBonusGems": 60,
+    "recommendedPower": 320,
+    "rounds": [
+      {
+        "round": 1,
+        "name": "Cổng Rừng Pha Lê",
+        "isBossRound": false,
+        "hpScale": 1.25,
+        "atkScale": 1.15,
+        "bonusIncome": 0,
+        "subWaves": [
+          { "delay": 0.4, "enemies": [{ "id": "shroom_magic", "count": 3 }, { "id": "frog_crystal", "count": 3 }, { "id": "imp_frost", "count": 2 }] },
+          { "delay": 4.0, "enemies": [{ "id": "spider_crypt", "count": 3 }, { "id": "wolf_forest", "count": 2 }] }
+        ]
+      },
+      {
+        "round": 2,
+        "name": "Vũ Điệu Nấm Phép",
+        "isBossRound": false,
+        "hpScale": 1.4,
+        "atkScale": 1.22,
+        "bonusIncome": 1,
+        "subWaves": [
+          { "delay": 0.4, "enemies": [{ "id": "shroom_magic", "count": 5 }, { "id": "puglin_raider", "count": 4 }] },
+          { "delay": 4.0, "enemies": [{ "id": "shroom_magic", "count": 4 }, { "id": "wolf_forest", "count": 4 }] }
+        ]
+      },
+      {
+        "round": 3,
+        "name": "Bóng Sói Dưới Tán Lá",
+        "isBossRound": false,
+        "hpScale": 1.55,
+        "atkScale": 1.3,
+        "bonusIncome": 1,
+        "subWaves": [
+          { "delay": 0.4, "enemies": [{ "id": "wolf_forest", "count": 6 }, { "id": "imp_flame", "count": 4 }] },
+          { "delay": 3.8, "enemies": [{ "id": "wolf_forest", "count": 6 }, { "id": "shroom_magic", "count": 4 }] }
+        ]
+      },
+      {
+        "round": 4,
+        "name": "Sương Mù Cổ Thụ",
+        "isBossRound": false,
+        "hpScale": 1.72,
+        "atkScale": 1.38,
+        "bonusIncome": 2,
+        "subWaves": [
+          { "delay": 0.4, "enemies": [{ "id": "shroom_magic", "count": 7 }, { "id": "puglin_raider", "count": 5 }] },
+          { "delay": 3.6, "enemies": [{ "id": "imp_flame", "count": 5 }, { "id": "wolf_forest", "count": 5 }] }
+        ]
+      },
+      {
+        "round": 5,
+        "name": "Đội Quân Trăng Tím",
+        "isBossRound": false,
+        "hpScale": 1.9,
+        "atkScale": 1.45,
+        "bonusIncome": 2,
+        "subWaves": [
+          { "delay": 0.4, "enemies": [{ "id": "wolf_forest", "count": 7 }, { "id": "imp_flame", "count": 5 }] },
+          { "delay": 3.5, "enemies": [{ "id": "puglin_raider", "count": 6 }, { "id": "shroom_magic", "count": 5 }] }
+        ]
+      },
+      {
+        "round": 6,
+        "name": "Cự Lang Nguyệt Ảnh",
+        "isBossRound": true,
+        "hpScale": 1.0,
+        "atkScale": 1.0,
+        "bonusIncome": 3,
+        "subWaves": [
+          { "delay": 0.5, "enemies": [{ "id": "boss_moon_wolf", "count": 1 }, { "id": "wolf_forest", "count": 3 }, { "id": "imp_flame", "count": 2 }] },
+          { "delay": 5.8, "enemies": [{ "id": "shroom_magic", "count": 4 }, { "id": "puglin_raider", "count": 3 }] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chapter_3_ruins",
+    "chapter": 3,
+    "name": "Tàn Tích Cổ Đại",
+    "subtitle": "Chương 3 • 6 Round",
+    "theme": "pastel_ruins",
+    "palette": {
+      "skyColor": "#FFF3E6",
+      "grassA": "#F3DFC1",
+      "grassB": "#F9E9CF",
+      "grassTuft": "#E3C8A1",
+      "ringColor": "#FFD6A5",
+      "treeColors": ["#FFD0A8", "#FFB3C6", "#FFE699", "#D8C2FF"],
+      "stoneColor": "#EFE4D6"
+    },
+    "arenaRadius": 22,
+    "roundCount": 6,
+    "baseRoundIncome": 4,
+    "battleGoldToMetaRate": 5.0,
+    "clearBonusGold": 580,
+    "clearBonusGems": 90,
+    "recommendedPower": 500,
+    "rounds": [
+      {
+        "round": 1,
+        "name": "Cổng Đá Hoàng Hôn",
+        "isBossRound": false,
+        "hpScale": 1.55,
+        "atkScale": 1.35,
+        "bonusIncome": 1,
+        "subWaves": [
+          { "delay": 0.4, "enemies": [{ "id": "golem_ruin", "count": 3 }, { "id": "imp_flame", "count": 3 }, { "id": "puglin_ember", "count": 3 }] },
+          { "delay": 4.2, "enemies": [{ "id": "spider_crypt", "count": 3 }, { "id": "imp_frost", "count": 3 }] }
+        ]
+      },
+      {
+        "round": 2,
+        "name": "Hành Lang Cổ Ngữ",
+        "isBossRound": false,
+        "hpScale": 1.72,
+        "atkScale": 1.42,
+        "bonusIncome": 1,
+        "subWaves": [
+          { "delay": 0.4, "enemies": [{ "id": "golem_ruin", "count": 5 }, { "id": "imp_flame", "count": 5 }] },
+          { "delay": 4.0, "enemies": [{ "id": "golem_ruin", "count": 4 }, { "id": "puglin_raider", "count": 5 }] }
+        ]
+      },
+      {
+        "round": 3,
+        "name": "Golem Thức Tỉnh",
+        "isBossRound": false,
+        "hpScale": 1.9,
+        "atkScale": 1.5,
+        "bonusIncome": 2,
+        "subWaves": [
+          { "delay": 0.4, "enemies": [{ "id": "golem_ruin", "count": 6 }, { "id": "imp_flame", "count": 6 }] },
+          { "delay": 3.8, "enemies": [{ "id": "golem_ruin", "count": 5 }, { "id": "shroom_magic", "count": 5 }] }
+        ]
+      },
+      {
+        "round": 4,
+        "name": "Quảng Trường Bão Cát",
+        "isBossRound": false,
+        "hpScale": 2.1,
+        "atkScale": 1.58,
+        "bonusIncome": 2,
+        "subWaves": [
+          { "delay": 0.4, "enemies": [{ "id": "golem_ruin", "count": 6 }, { "id": "puglin_raider", "count": 6 }] },
+          { "delay": 3.6, "enemies": [{ "id": "golem_ruin", "count": 5 }, { "id": "imp_flame", "count": 6 }] }
+        ]
+      },
+      {
+        "round": 5,
+        "name": "Hộ Vệ Thánh Điện",
+        "isBossRound": false,
+        "hpScale": 2.3,
+        "atkScale": 1.65,
+        "bonusIncome": 3,
+        "subWaves": [
+          { "delay": 0.4, "enemies": [{ "id": "golem_ruin", "count": 7 }, { "id": "imp_flame", "count": 6 }] },
+          { "delay": 3.5, "enemies": [{ "id": "golem_ruin", "count": 6 }, { "id": "puglin_raider", "count": 7 }] }
+        ]
+      },
+      {
+        "round": 6,
+        "name": "Vệ Thần Cổ Đại",
+        "isBossRound": true,
+        "hpScale": 1.0,
+        "atkScale": 1.0,
+        "bonusIncome": 4,
+        "subWaves": [
+          { "delay": 0.5, "enemies": [{ "id": "boss_ancient_guardian", "count": 1 }, { "id": "golem_ruin", "count": 3 }, { "id": "imp_flame", "count": 3 }] },
+          { "delay": 6.0, "enemies": [{ "id": "puglin_raider", "count": 4 }, { "id": "wolf_forest", "count": 3 }] }
+        ]
+      }
+    ]
+  }
+]

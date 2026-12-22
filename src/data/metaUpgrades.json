@@ -1,0 +1,74 @@
+[
+  {
+    "id": "meta_hp",
+    "name": "Sinh Lực Vĩnh Cửu",
+    "icon": "❤️",
+    "statKey": "maxHp",
+    "description": "Tăng HP tối đa vĩnh viễn cho mọi anh hùng.",
+    "maxLevel": 20,
+    "baseCost": 60,
+    "costStep": 45,
+    "valuePerLevel": 18,
+    "isPercent": false
+  },
+  {
+    "id": "meta_atk",
+    "name": "Kiếm Ý Thức Tỉnh",
+    "icon": "⚔️",
+    "statKey": "attack",
+    "description": "Tăng Sức Công vĩnh viễn cho mọi anh hùng.",
+    "maxLevel": 20,
+    "baseCost": 70,
+    "costStep": 55,
+    "valuePerLevel": 4,
+    "isPercent": false
+  },
+  {
+    "id": "meta_crit",
+    "name": "Nhãn Lực Chí Mạng",
+    "icon": "💥",
+    "statKey": "critRate",
+    "description": "Tăng tỷ lệ Chí Mạng vĩnh viễn.",
+    "maxLevel": 15,
+    "baseCost": 85,
+    "costStep": 65,
+    "valuePerLevel": 0.015,
+    "isPercent": true
+  },
+  {
+    "id": "meta_speed",
+    "name": "Bước Chân Gió Nhẹ",
+    "icon": "👟",
+    "statKey": "moveSpeed",
+    "description": "Tăng tốc độ di chuyển vĩnh viễn.",
+    "maxLevel": 15,
+    "baseCost": 75,
+    "costStep": 55,
+    "valuePerLevel": 0.025,
+    "isPercent": true
+  },
+  {
+    "id": "meta_gold",
+    "name": "Phước Lành Phú Quý",
+    "icon": "🪙",
+    "statKey": "goldBonus",
+    "description": "Tăng % Vàng Trận và Vàng thưởng nhận được.",
+    "maxLevel": 15,
+    "baseCost": 90,
+    "costStep": 70,
+    "valuePerLevel": 0.06,
+    "isPercent": true
+  },
+  {
+    "id": "meta_exp",
+    "name": "Kinh Nghiệm Cổ Thư",
+    "icon": "📚",
+    "statKey": "expBonus",
+    "description": "Tăng % EXP nhận được khi diệt quái.",
+    "maxLevel": 15,
+    "baseCost": 90,
+    "costStep": 70,
+    "valuePerLevel": 0.06,
+    "isPercent": true
+  }
+]

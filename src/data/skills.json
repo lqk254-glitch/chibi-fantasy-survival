@@ -1,0 +1,299 @@
+[
+  {
+    "id": "orbit_blades",
+    "name": "Lưỡi Kiếm Xoay",
+    "category": "active",
+    "element": "wind",
+    "icon": "🌀",
+    "maxLevel": 5,
+    "evolutionName": "Bão Kiếm Ngân Hà",
+    "description": "Triệu hồi các thanh kiếm phép xoay quanh người, chém liên tục kẻ địch chạm phải.",
+    "levelDescriptions": [
+      "2 thanh kiếm xoay quanh (18 sát thương).",
+      "3 thanh kiếm, tốc độ xoay +20% (25 sát thương).",
+      "4 thanh kiếm, bán kính rộng hơn (34 sát thương).",
+      "5 thanh kiếm, tốc độ xoay +35% (44 sát thương).",
+      "6 thanh kiếm rực sáng cực nhanh (58 sát thương)."
+    ],
+    "levels": [
+      { "count": 2, "damage": 18, "radius": 2.45, "speed": 2.8 },
+      { "count": 3, "damage": 25, "radius": 2.65, "speed": 3.3 },
+      { "count": 4, "damage": 34, "radius": 2.85, "speed": 3.7 },
+      { "count": 5, "damage": 44, "radius": 3.05, "speed": 4.2 },
+      { "count": 6, "damage": 58, "radius": 3.25, "speed": 4.8 }
+    ]
+  },
+  {
+    "id": "fireball",
+    "name": "Cầu Lửa",
+    "category": "active",
+    "element": "fire",
+    "icon": "🔥",
+    "maxLevel": 5,
+    "evolutionName": "Thiên Thạch Phượng Hoàng",
+    "description": "Phóng cầu lửa pastel bùng nổ sát thương diện rộng về phía kẻ địch gần nhất.",
+    "levelDescriptions": [
+      "Bắn 1 cầu lửa nổ lan mỗi 2.0 giây (34 sát thương).",
+      "Sát thương nổ +45%, bán kính nổ lớn hơn (48 sát thương).",
+      "Bắn liên tiếp 2 cầu lửa, hồi chiêu 1.75 giây (60 sát thương).",
+      "Bán kính nổ lớn, hồi chiêu 1.5 giây (76 sát thương).",
+      "Bắn 3 cầu lửa nổ rực rỡ mỗi 1.3 giây (98 sát thương)."
+    ],
+    "levels": [
+      { "count": 1, "damage": 34, "cooldown": 2.0, "aoeRadius": 1.9, "speed": 10.8 },
+      { "count": 1, "damage": 48, "cooldown": 1.85, "aoeRadius": 2.25, "speed": 11.4 },
+      { "count": 2, "damage": 60, "cooldown": 1.75, "aoeRadius": 2.4, "speed": 12.0 },
+      { "count": 2, "damage": 76, "cooldown": 1.5, "aoeRadius": 2.75, "speed": 12.6 },
+      { "count": 3, "damage": 98, "cooldown": 1.3, "aoeRadius": 3.1, "speed": 13.2 }
+    ]
+  },
+  {
+    "id": "chain_lightning",
+    "name": "Sét Chuỗi",
+    "category": "active",
+    "element": "lightning",
+    "icon": "⚡",
+    "maxLevel": 5,
+    "evolutionName": "Lôi Đình Cửu Thiên",
+    "description": "Giáng tia sét lan truyền qua nhiều mục tiêu gần nhau gây sát thương tức thì.",
+    "levelDescriptions": [
+      "Đánh lan 3 mục tiêu mỗi 2.3 giây (28 sát thương).",
+      "Đánh lan 4 mục tiêu, hồi chiêu 2.0 giây (40 sát thương).",
+      "Đánh lan 5 mục tiêu, hồi chiêu 1.8 giây (52 sát thương).",
+      "Đánh lan 6 mục tiêu, hồi chiêu 1.55 giây (68 sát thương).",
+      "Đánh lan 8 mục tiêu, hồi chiêu 1.3 giây (88 sát thương)."
+    ],
+    "levels": [
+      { "chains": 3, "damage": 28, "cooldown": 2.3, "range": 7.8 },
+      { "chains": 4, "damage": 40, "cooldown": 2.0, "range": 8.4 },
+      { "chains": 5, "damage": 52, "cooldown": 1.8, "range": 9.0 },
+      { "chains": 6, "damage": 68, "cooldown": 1.55, "range": 9.6 },
+      { "chains": 8, "damage": 88, "cooldown": 1.3, "range": 10.5 }
+    ]
+  },
+  {
+    "id": "frost_shield",
+    "name": "Khiên Băng",
+    "category": "active",
+    "element": "ice",
+    "icon": "❄️",
+    "maxLevel": 5,
+    "evolutionName": "Vương Quốc Tuyết Vĩnh Cửu",
+    "description": "Tạo vòng hào quang băng xung quanh giúp làm chậm, gây sát thương và giảm sát thương nhận vào.",
+    "levelDescriptions": [
+      "Vòng băng làm chậm 30%, giảm 12% ST nhận (12 ST/nhịp).",
+      "Vòng băng rộng hơn, làm chậm 38%, giảm 18% ST nhận (18 ST/nhịp).",
+      "Làm chậm 45%, giảm 24% ST nhận (25 ST/nhịp).",
+      "Vòng băng lớn, làm chậm 52%, giảm 30% ST nhận (34 ST/nhịp).",
+      "Bão tuyết hộ thể: làm chậm 60%, giảm 38% ST nhận (46 ST/nhịp)."
+    ],
+    "levels": [
+      { "radius": 2.9, "damage": 12, "tickInterval": 0.65, "slow": 0.3, "damageReduction": 0.12 },
+      { "radius": 3.3, "damage": 18, "tickInterval": 0.6, "slow": 0.38, "damageReduction": 0.18 },
+      { "radius": 3.7, "damage": 25, "tickInterval": 0.55, "slow": 0.45, "damageReduction": 0.24 },
+      { "radius": 4.1, "damage": 34, "tickInterval": 0.5, "slow": 0.52, "damageReduction": 0.3 },
+      { "radius": 4.6, "damage": 46, "tickInterval": 0.45, "slow": 0.6, "damageReduction": 0.38 }
+    ]
+  },
+  {
+    "id": "haste_wind",
+    "name": "Tăng Tốc Đánh",
+    "category": "passive",
+    "element": "wind",
+    "icon": "💨",
+    "maxLevel": 5,
+    "evolutionName": "Phong Thần Bộ",
+    "description": "Gia tăng tốc độ vung vũ khí và tốc độ di chuyển của anh hùng.",
+    "levelDescriptions": [
+      "+18% tốc độ đánh, +6% tốc chạy.",
+      "+36% tốc độ đánh, +12% tốc chạy.",
+      "+55% tốc độ đánh, +18% tốc chạy.",
+      "+75% tốc độ đánh, +24% tốc chạy.",
+      "+100% tốc độ đánh, +32% tốc chạy."
+    ],
+    "levels": [
+      { "attackSpeedBonus": 0.18, "moveSpeedBonus": 0.06 },
+      { "attackSpeedBonus": 0.36, "moveSpeedBonus": 0.12 },
+      { "attackSpeedBonus": 0.55, "moveSpeedBonus": 0.18 },
+      { "attackSpeedBonus": 0.75, "moveSpeedBonus": 0.24 },
+      { "attackSpeedBonus": 1.0, "moveSpeedBonus": 0.32 }
+    ]
+  },
+  {
+    "id": "starlight_power",
+    "name": "Kiếm Khí Tinh Tú",
+    "category": "passive",
+    "element": "light",
+    "icon": "🌟",
+    "maxLevel": 5,
+    "evolutionName": "Thánh Kiếm Ánh Dương",
+    "description": "Cường hóa sức mạnh đòn đánh, mở rộng tầm đánh và tăng tỷ lệ chí mạng.",
+    "levelDescriptions": [
+      "+22% sát thương, +12% tầm đánh, +4% chí mạng.",
+      "+44% sát thương, +24% tầm đánh, +8% chí mạng.",
+      "+68% sát thương, +36% tầm đánh, +12% chí mạng.",
+      "+95% sát thương, +48% tầm đánh, +17% chí mạng.",
+      "+128% sát thương, +60% tầm đánh, +24% chí mạng."
+    ],
+    "levels": [
+      { "damageBonus": 0.22, "rangeBonus": 0.12, "critRateBonus": 0.04 },
+      { "damageBonus": 0.44, "rangeBonus": 0.24, "critRateBonus": 0.08 },
+      { "damageBonus": 0.68, "rangeBonus": 0.36, "critRateBonus": 0.12 },
+      { "damageBonus": 0.95, "rangeBonus": 0.48, "critRateBonus": 0.17 },
+      { "damageBonus": 1.28, "rangeBonus": 0.6, "critRateBonus": 0.24 }
+    ]
+  },
+  {
+    "id": "vitality_bloom",
+    "name": "Chúc Phúc Thảo Nguyên",
+    "category": "passive",
+    "element": "light",
+    "icon": "💖",
+    "maxLevel": 5,
+    "evolutionName": "Trái Tim Bất Diệt",
+    "description": "Tăng máu tối đa, hồi ngay một lượng máu và tự hồi phục mỗi giây.",
+    "levelDescriptions": [
+      "+30 HP tối đa, hồi 25 HP ngay, +1.5 HP/giây.",
+      "+65 HP tối đa, hồi 35 HP ngay, +3.0 HP/giây.",
+      "+105 HP tối đa, hồi 45 HP ngay, +4.8 HP/giây.",
+      "+150 HP tối đa, hồi 60 HP ngay, +7.0 HP/giây.",
+      "+210 HP tối đa, hồi 85 HP ngay, +10.0 HP/giây."
+    ],
+    "levels": [
+      { "maxHpBonus": 30, "instantHeal": 25, "hpRegen": 1.5 },
+      { "maxHpBonus": 65, "instantHeal": 35, "hpRegen": 3.0 },
+      { "maxHpBonus": 105, "instantHeal": 45, "hpRegen": 4.8 },
+      { "maxHpBonus": 150, "instantHeal": 60, "hpRegen": 7.0 },
+      { "maxHpBonus": 210, "instantHeal": 85, "hpRegen": 10.0 }
+    ]
+  },
+  {
+    "id": "exp_aura",
+    "name": "Hào Quang Kinh Nghiệm",
+    "category": "passive",
+    "element": "light",
+    "icon": "📚",
+    "maxLevel": 5,
+    "evolutionName": "Trí Tuệ Cổ Thư",
+    "description": "Gia tăng trực tiếp lượng EXP nhận được mỗi khi tiêu diệt quái.",
+    "levelDescriptions": [
+      "+22% EXP nhận được từ quái chết.",
+      "+44% EXP nhận được từ quái chết.",
+      "+68% EXP nhận được từ quái chết.",
+      "+95% EXP nhận được từ quái chết.",
+      "+130% EXP nhận được từ quái chết."
+    ],
+    "levels": [
+      { "expBonus": 0.22 },
+      { "expBonus": 0.44 },
+      { "expBonus": 0.68 },
+      { "expBonus": 0.95 },
+      { "expBonus": 1.3 }
+    ]
+  },
+  {
+    "id": "lucky_pouch",
+    "name": "Túi Vàng May Mắn",
+    "category": "passive",
+    "element": "fire",
+    "icon": "💰",
+    "maxLevel": 5,
+    "evolutionName": "Kho Báu Hoàng Gia",
+    "description": "Gia tăng % Thu nhập Vàng Trận nhận được cuối mỗi Round để xây và nâng nhà nhanh hơn.",
+    "levelDescriptions": [
+      "+20% Thu nhập Vàng cuối mỗi Round.",
+      "+40% Thu nhập Vàng cuối mỗi Round.",
+      "+65% Thu nhập Vàng cuối mỗi Round.",
+      "+95% Thu nhập Vàng cuối mỗi Round.",
+      "+130% Thu nhập Vàng cuối mỗi Round."
+    ],
+    "levels": [
+      { "battleGoldBonus": 0.2 },
+      { "battleGoldBonus": 0.4 },
+      { "battleGoldBonus": 0.65 },
+      { "battleGoldBonus": 0.95 },
+      { "battleGoldBonus": 1.3 }
+    ]
+  },
+  {
+    "id": "konoha_whirlwind",
+    "name": "Lá Xoáy Phong",
+    "category": "active",
+    "element": "wind",
+    "icon": "🌪️",
+    "heroOnly": "kaito_monk",
+    "maxLevel": 6,
+    "evolutionName": "Whirlwind: Beast Mode (Hổ Xanh)",
+    "description": "Đá xoay tốc độ cao quét sạch kẻ địch xung quanh, tiến hóa Lv6 triệu hồi dư ảnh Hổ Xanh!",
+    "levelDescriptions": [
+      "Lv1 – Đá đơn vòng ngang: Quét vòng rộng 210° đẩy lùi kẻ địch.",
+      "Lv2 – Tăng 25% sát thương và mở rộng tầm đá xoáy.",
+      "Lv3 – Đá đôi: Tung liên hoàn đá thấp quét chân + đá ngang cực mạnh!",
+      "Lv4 – Giảm hồi chiêu, tăng 30% sát thương đá đôi.",
+      "Lv5 – Xoay đá liên hoàn 3 vòng: Cuốn xoáy 360° đánh 3 nhịp liên tiếp!",
+      "Lv6 – TIẾN HÓA Beast Mode (Hổ Xanh): Triệu hồi dư ảnh Hổ Xanh càn quét + sóng xung kích!"
+    ],
+    "levels": [
+      { "damage": 42, "cooldown": 2.8, "aoeRadius": 3.4, "count": 1 },
+      { "damage": 54, "cooldown": 2.6, "aoeRadius": 3.7, "count": 1 },
+      { "damage": 68, "cooldown": 2.4, "aoeRadius": 4.0, "count": 2 },
+      { "damage": 84, "cooldown": 2.2, "aoeRadius": 4.3, "count": 2 },
+      { "damage": 102, "cooldown": 2.0, "aoeRadius": 4.8, "count": 3 },
+      { "damage": 148, "cooldown": 1.85, "aoeRadius": 5.8, "count": 4 }
+    ]
+  },
+  {
+    "id": "dynamic_entry",
+    "name": "Nhập Thân Tốc Kích",
+    "category": "active",
+    "element": "physical",
+    "icon": "⚡",
+    "heroOnly": "kaito_monk",
+    "maxLevel": 6,
+    "evolutionName": "Dynamic Entry: Flash Impact",
+    "description": "Lao tốc độ cao tung cú đá xuyên phá kẻ địch, tiến hóa Lv6 phân thân dư ảnh đa hướng!",
+    "levelDescriptions": [
+      "Lv1 – Lao tới + đá thẳng: Phóng nhanh tới địch và tung cú đá thẳng gây choáng.",
+      "Lv2 – Tăng 25% sát thương và tầm lao tốc kích.",
+      "Lv3 – Đá kép: Lao tới tung 2 đòn đá thẳng + đá ngang giữa không trung!",
+      "Lv4 – Giảm hồi chiêu, tăng sát thương và thời gian choáng.",
+      "Lv5 – Đá từ trên không: Xuất hiện phía trên mục tiêu giáng cú đá bổ cực mạnh!",
+      "Lv6 – TIẾN HÓA Flash Impact: Dư ảnh xanh tấn công đa hướng + đá xuyên phá sóng xung kích!"
+    ],
+    "levels": [
+      { "damage": 48, "cooldown": 3.2, "aoeRadius": 2.8, "count": 1 },
+      { "damage": 62, "cooldown": 3.0, "aoeRadius": 3.1, "count": 1 },
+      { "damage": 78, "cooldown": 2.75, "aoeRadius": 3.4, "count": 2 },
+      { "damage": 96, "cooldown": 2.5, "aoeRadius": 3.7, "count": 2 },
+      { "damage": 122, "cooldown": 2.3, "aoeRadius": 4.2, "count": 3 },
+      { "damage": 168, "cooldown": 2.05, "aoeRadius": 5.2, "count": 4 }
+    ]
+  },
+  {
+    "id": "leaf_rising_wind",
+    "name": "Mộc Diệp Thăng Phong",
+    "category": "active",
+    "element": "wind",
+    "icon": "🍃",
+    "heroOnly": "kaito_monk",
+    "maxLevel": 6,
+    "evolutionName": "Leaf Rising Wind: Sky Breaker",
+    "description": "Cú đá móc từ dưới hất tung kẻ địch lên không, tiến hóa Lv6 giậm Sky Breaker vỡ mặt đất!",
+    "levelDescriptions": [
+      "Lv1 – Đá móc hất lên: Hất tung kẻ địch trước mặt lên không trung.",
+      "Lv2 – Tăng 25% sát thương và độ rộng cú đá móc.",
+      "Lv3 – Đá thấp + đá móc: Combo 3 nhịp quét thấp chuyển sang đá móc hất tung!",
+      "Lv4 – Giảm hồi chiêu và tăng mạnh sát thương hất tung.",
+      "Lv5 – Combo trên không: Nhảy vọt lên không trung tung liên hoàn cước cực nhanh!",
+      "Lv6 – TIẾN HÓA Sky Breaker: Xoay trên cao giậm xuống tạo sóng chấn động tròn vỡ mặt đất!"
+    ],
+    "levels": [
+      { "damage": 45, "cooldown": 3.0, "aoeRadius": 3.0, "count": 1 },
+      { "damage": 58, "cooldown": 2.8, "aoeRadius": 3.3, "count": 1 },
+      { "damage": 74, "cooldown": 2.55, "aoeRadius": 3.6, "count": 2 },
+      { "damage": 92, "cooldown": 2.35, "aoeRadius": 3.9, "count": 2 },
+      { "damage": 118, "cooldown": 2.15, "aoeRadius": 4.4, "count": 3 },
+      { "damage": 172, "cooldown": 1.95, "aoeRadius": 5.9, "count": 4 }
+    ]
+  }
+]

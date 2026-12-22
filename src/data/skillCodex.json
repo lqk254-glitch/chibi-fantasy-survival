@@ -1,0 +1,156 @@
+{
+  "starShardCosts": [20, 40, 60, 90, 120],
+  "qualityTiers": [
+    { "tier": 1, "id": "transcendent", "label": "Siêu Việt", "color": "#73B3D9", "border": "#2E5D7A", "shardCost": 0 },
+    { "tier": 2, "id": "elite", "label": "Tinh Anh", "color": "#B87CE6", "border": "#5C2D85", "shardCost": 25 },
+    { "tier": 3, "id": "epic", "label": "Sử Thi", "color": "#D98A3B", "border": "#6E3D0D", "shardCost": 50 },
+    { "tier": 4, "id": "legendary", "label": "Huyền Thoại", "color": "#D94545", "border": "#6B1414", "shardCost": 85 },
+    { "tier": 5, "id": "mythic", "label": "Thần Thoại", "color": "#C73A82", "border": "#5C1137", "shardCost": 130 }
+  ],
+  "skills": {
+    "orbit_blades": {
+      "starBonuses": [
+        "ST Lưỡi Kiếm Xoay +6%",
+        "ST Lưỡi Kiếm Xoay +8%",
+        "Tốc độ xoay kiếm +12%",
+        "Tỷ lệ Chí Mạng kiếm +10%",
+        "ST Nguyên tố Phong +15%"
+      ],
+      "tierEffects": [
+        "Mở khóa Lưỡi Kiếm Xoay trong trận.",
+        "Mở khóa thức tỉnh Bão Kiếm Ngân Hà khi đạt Lv.5.",
+        "Lưỡi kiếm mở rộng bán kính +20% và gây đẩy lùi mạnh hơn.",
+        "Chém trúng quái có 25% phóng thêm Kiếm Khí Xoáy nhỏ.",
+        "Thức tỉnh tối thượng: +2 thanh kiếm xoay vĩnh viễn ngay từ Lv.1."
+      ]
+    },
+    "fireball": {
+      "starBonuses": [
+        "ST Cầu Lửa +6%",
+        "Bán kính nổ Cầu Lửa +10%",
+        "ST Chí Mạng Cầu Lửa +12%",
+        "Giảm hồi chiêu Cầu Lửa -10%",
+        "ST Nguyên tố Hỏa +15%"
+      ],
+      "tierEffects": [
+        "Mở khóa Cầu Lửa trong trận.",
+        "Mở khóa thức tỉnh Thiên Thạch Phượng Hoàng khi đạt Lv.5.",
+        "Vụ nổ để lại vệt tro tàn đốt cháy địch trong 2 giây.",
+        "Cầu Lửa xuyên 1 mục tiêu trước khi phát nổ diện rộng.",
+        "Thức tỉnh tối thượng: +1 Cầu Lửa mỗi lần bắn & nổ chuỗi đôi."
+      ]
+    },
+    "chain_lightning": {
+      "starBonuses": [
+        "ST Sét Chuỗi +6%",
+        "Số mục tiêu lan +1",
+        "Tỷ lệ Chí Mạng Sét +10%",
+        "Giảm hồi chiêu Sét Chuỗi -12%",
+        "ST Nguyên tố Lôi +15%"
+      ],
+      "tierEffects": [
+        "Mở khóa Sét Chuỗi trong trận.",
+        "Mở khóa thức tỉnh Lôi Đình Cửu Thiên khi đạt Lv.5.",
+        "Mục tiêu trúng sét bị tê liệt giảm 25% tốc chạy trong 1.5s.",
+        "Tia sét có 30% nhảy lặp lại trên Boss hoặc quái Tinh Anh.",
+        "Thức tỉnh tối thượng: Mỗi 3 lần đánh giáng 1 Lôi Cầu nổ diện rộng."
+      ]
+    },
+    "frost_shield": {
+      "starBonuses": [
+        "ST Khiên Băng +6%",
+        "Phạm vi Khiên Băng +10%",
+        "Giảm sát thương nhận +4%",
+        "Hiệu quả làm chậm +10%",
+        "ST Nguyên tố Băng +15%"
+      ],
+      "tierEffects": [
+        "Mở khóa Khiên Băng trong trận.",
+        "Mở khóa thức tỉnh Vương Quốc Tuyết Vĩnh Cửu khi đạt Lv.5.",
+        "Vòng băng đóng băng hoàn toàn quái thường trong 0.8s mỗi 4 nhịp.",
+        "Giảm 15% sát thương quái gây lên Nhà Chính khi đứng gần Hero.",
+        "Thức tỉnh tối thượng: Phóng 6 mũi băng tỏa ra xung quanh mỗi 3 giây."
+      ]
+    },
+    "haste_wind": {
+      "starBonuses": [
+        "Tốc độ đánh +3%",
+        "Tốc độ di chuyển +3%",
+        "Tốc độ đánh +5%",
+        "Giảm hồi chiêu Tuyệt Kỹ -8%",
+        "Toàn đội +6% Tốc Độ Đánh"
+      ],
+      "tierEffects": [
+        "Mở khóa Tăng Tốc Đánh trong trận.",
+        "Mở khóa thức tỉnh Phong Thần Bộ khi đạt Lv.5.",
+        "Di chuyển liên tục tích tụ luồng gió tăng +12% né đòn.",
+        "Mỗi đòn đánh có 15% kích hoạt liên kích tức thì.",
+        "Thức tỉnh tối thượng: Buff +20% tốc bắn cho toàn bộ Tháp Phép."
+      ]
+    },
+    "starlight_power": {
+      "starBonuses": [
+        "Sức Công cơ bản +5%",
+        "Tầm đánh +6%",
+        "Tỷ lệ Chí Mạng +4%",
+        "ST Chí Mạng +15%",
+        "ST Nguyên tố Quang +15%"
+      ],
+      "tierEffects": [
+        "Mở khóa Kiếm Khí Tinh Tú trong trận.",
+        "Mở khóa thức tỉnh Thánh Kiếm Ánh Dương khi đạt Lv.5.",
+        "Đòn Chí Mạng tạo vụ nổ ánh sao nhỏ gây 40% ST lan.",
+        "Tăng +20% sát thương gây lên Boss chương.",
+        "Thức tỉnh tối thượng: Đòn đánh thường luôn có kiếm khí xuyên thẳng."
+      ]
+    },
+    "vitality_bloom": {
+      "starBonuses": [
+        "HP tối đa +4%",
+        "Hồi máu mỗi giây +1",
+        "HP tối đa +6%",
+        "HP tối đa Nhà Chính +10%",
+        "Hồi phục giữa Round +15%"
+      ],
+      "tierEffects": [
+        "Mở khóa Chúc Phúc Thảo Nguyên trong trận.",
+        "Mở khóa thức tỉnh Trái Tim Bất Diệt khi đạt Lv.5.",
+        "Mỗi khi hồi máu, tạo lá chắn hấp thụ sát thương nhỏ.",
+        "Tự động hồi 5% HP Nhà Chính sau mỗi 15 giây trong round.",
+        "Thức tỉnh tối thượng: 1 lần/trận hồi sinh 50% HP khi HP chạm 0."
+      ]
+    },
+    "exp_aura": {
+      "starBonuses": [
+        "EXP nhận +5%",
+        "EXP nhận +6%",
+        "Tăng +1 lượt Làm Mới thẻ kỹ năng",
+        "EXP nhận +10%",
+        "Mỗi khi lên cấp hồi 10% HP"
+      ],
+      "tierEffects": [
+        "Mở khóa Hào Quang Kinh Nghiệm trong trận.",
+        "Mở khóa thức tỉnh Trí Tuệ Cổ Thư khi đạt Lv.5.",
+        "Bắt đầu trận đấu với sẵn 30% thanh EXP cấp 1.",
+        "Khi lên cấp tạo sóng xung kích đẩy lùi toàn bộ quái gần.",
+        "Thức tỉnh tối thượng: Có 20% cơ hội nhận 2 cấp cùng lúc khi đầy EXP."
+      ]
+    },
+    "lucky_pouch": {
+      "starBonuses": [
+        "Thu nhập Vàng cuối Round +6%",
+        "Thu nhập Vàng cuối Round +8%",
+        "Giảm 5% giá xây/nâng công trình",
+        "Thu nhập Vàng cuối Round +12%",
+        "Tỷ lệ quy đổi Vàng Meta +5%"
+      ],
+      "tierEffects": [
+        "Mở khóa Túi Vàng May Mắn trong trận.",
+        "Mở khóa thức tỉnh Kho Báu Hoàng Gia khi đạt Lv.5.",
+        "Mỏ Vàng sinh thêm +20% Vàng Trận mỗi cuối Round.",
+        "Giảm 12% giá nâng cấp Nhà Chính & Tháp Phép.",
+        "Thức tỉnh tối thượng: Cuối mỗi Round có 35% nhân đôi tiền thưởng Round."
+      ]
+    }
+  }
+}

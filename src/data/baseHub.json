@@ -1,0 +1,62 @@
+[
+  {
+    "id": "gold_vault",
+    "name": "Kho Vàng Phép",
+    "icon": "🏦",
+    "description": "Tích trữ Vàng Tuần Tra offline mỗi phút & tăng Vàng Trận khởi đầu khi vào ải.",
+    "maxLevel": 5,
+    "baseGoldCost": 180,
+    "goldCostStep": 140,
+    "coreElement": "fire",
+    "coreCostPerLevel": 2,
+    "effects": {
+      "patrolGoldPerHourPerLevel": 90,
+      "startingBattleGoldPerLevel": 1
+    }
+  },
+  {
+    "id": "mana_generator",
+    "name": "Trạm Phát Năng Lượng",
+    "icon": "⚡",
+    "description": "Cung cấp năng lượng ma pháp: tăng Công & Tốc Đánh toàn đội, đồng thời tăng HP Nhà Chính.",
+    "maxLevel": 5,
+    "baseGoldCost": 200,
+    "goldCostStep": 160,
+    "coreElement": "lightning",
+    "coreCostPerLevel": 2,
+    "effects": {
+      "attackPerLevel": 5,
+      "mainHallHpPerLevel": 80
+    }
+  },
+  {
+    "id": "mine_workshop",
+    "name": "Xưởng Công Trình",
+    "icon": "🏗️",
+    "description": "Nâng cấp cho phép mang sẵn 1 công trình Lv.1 vào Ô #1 ngay từ Round 1 & tăng Vàng Meta.",
+    "maxLevel": 5,
+    "baseGoldCost": 220,
+    "goldCostStep": 170,
+    "coreElement": "ice",
+    "coreCostPerLevel": 2,
+    "effects": {
+      "goldBonusPctPerLevel": 0.04,
+      "unlockStartingBuildingAtLevel": 1
+    }
+  },
+  {
+    "id": "training_hall",
+    "name": "Võ Đường Chibi",
+    "icon": "⛩️",
+    "description": "Rèn luyện Anh Hùng: tăng HP tối đa & EXP nhận được trong trận.",
+    "maxLevel": 5,
+    "baseGoldCost": 190,
+    "goldCostStep": 150,
+    "coreElement": "fire",
+    "coreCostPerLevel": 1,
+    "effects": {
+      "maxHpPerLevel": 28,
+      "expBonusPctPerLevel": 0.04
+    }
+  }
+]

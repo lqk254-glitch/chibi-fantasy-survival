@@ -1,0 +1,113 @@
+[
+  {
+    "id": "pet_star_slime",
+    "name": "Slime Sao May Mắn",
+    "archetype": "star_slime",
+    "rarity": "rare",
+    "element": "wind",
+    "icon": "🌟",
+    "description": "Tiểu tinh linh Slime đội vương miện sao nhỏ, bắn tia gió phép & tăng Vàng cuối Round.",
+    "skillName": "Bong Bóng Sao",
+    "skillCooldown": 2.4,
+    "attackRatio": 0.36,
+    "passiveBonus": {
+      "goldBonus": 0.12,
+      "moveSpeed": 0.04
+    },
+    "unlockCost": {
+      "gold": 0,
+      "gems": 0
+    },
+    "palette": {
+      "body": "#9CEFD0",
+      "accent": "#FFE066",
+      "glow": "#7AE5B2",
+      "outline": "#2E5B48"
+    }
+  },
+  {
+    "id": "pet_ember_dragon",
+    "name": "Rồng Lửa Nhí",
+    "archetype": "ember_dragon",
+    "rarity": "epic",
+    "element": "fire",
+    "icon": "🐉",
+    "description": "Tiểu long hệ Hỏa phun cầu lửa nổ diện rộng, tăng mạnh Công cho toàn đội.",
+    "skillName": "Hơi Thở Rồng Con",
+    "skillCooldown": 2.2,
+    "attackRatio": 0.52,
+    "passiveBonus": {
+      "attack": 12,
+      "critRate": 0.04
+    },
+    "unlockCost": {
+      "gold": 400,
+      "gems": 0,
+      "core": { "element": "fire", "amount": 5 }
+    },
+    "palette": {
+      "body": "#FF8C72",
+      "accent": "#FFD166",
+      "glow": "#FF6B57",
+      "outline": "#6E2620"
+    }
+  },
+  {
+    "id": "pet_frost_owl",
+    "name": "Cú Tuyết Băng",
+    "archetype": "frost_owl",
+    "rarity": "epic",
+    "element": "ice",
+    "icon": "🦉",
+    "description": "Chú cú tuyết bay lượn bắn lông vũ băng làm chậm quái và gia tăng HP tối đa.",
+    "skillName": "Lông Vũ Băng Giá",
+    "skillCooldown": 2.3,
+    "attackRatio": 0.44,
+    "chillSlow": 0.3,
+    "passiveBonus": {
+      "maxHp": 65,
+      "armor": 3
+    },
+    "unlockCost": {
+      "gold": 450,
+      "gems": 0,
+      "core": { "element": "ice", "amount": 5 }
+    },
+    "palette": {
+      "body": "#CBEFFF",
+      "accent": "#7DD3FC",
+      "glow": "#9CE3F8",
+      "outline": "#284B63"
+    }
+  },
+  {
+    "id": "pet_cloud_fox",
+    "name": "Hồ Ly Mây Quang",
+    "archetype": "cloud_fox",
+    "rarity": "legendary",
+    "element": "light",
+    "icon": "🦊",
+    "description": "Linh thú chín đuôi mềm mại phát xung ánh sáng vừa tấn công vừa hồi máu cho Hero.",
+    "skillName": "Hào Quang Hồ Ly",
+    "skillCooldown": 2.8,
+    "attackRatio": 0.5,
+    "healHeroPct": 0.04,
+    "passiveBonus": {
+      "attack": 10,
+      "maxHp": 55,
+      "expBonus": 0.12,
+      "critRate": 0.05
+    },
+    "unlockCost": {
+      "gold": 600,
+      "gems": 0,
+      "core": { "element": "lightning", "amount": 6 }
+    },
+    "palette": {
+      "body": "#FFF1C1",
+      "accent": "#FFB3D9",
+      "glow": "#FFE699",
+      "outline": "#6B4423"
+    }
+  }
+]
